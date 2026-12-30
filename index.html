@@ -1,0 +1,2450 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鳳凰花城 Hải Phòng｜海防 25 家在地美食名店與市場全指南</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Terracotta Style Tokens */
+      --background: #f9f3eb;
+      --surface-container-low: #f3e9dc;
+      --surface-container: #ede0d0;
+      --surface-container-high: #e4d4c0;
+      --surface-card: #fcf8f2;
+
+      --on-surface: #261b15;
+      --on-surface-variant: #57483f;
+
+      --outline: #9e8a78;
+      --outline-variant: #dfd0be;
+      --outline-button: #c4b29e;
+
+      --primary: #b84a24;
+      --on-primary: #ffffff;
+      --primary-container: #f7ebe0;
+      --primary-border: #c98a6b;
+      --on-primary-container: #7d2e12;
+      --secondary: #8f6524;
+      --tertiary: #1d6356;
+      --tertiary-container: #e1efe9;
+      --tertiary-border: #b5d6c9;
+      --on-tertiary-container: #13473d;
+      --error: #b82929;
+      --on-error: #ffffff;
+
+      --data-1: #b84a24;
+      --data-2: #1d6356;
+      --data-3: #b5893e;
+      --data-4: #8c3838;
+      --data-context: #a39384;
+
+      /* Scene Illustration Palette Tokens */
+      --scene-sky: #f5e6d3;
+      --scene-brick: #b84a24;
+      --scene-brick-dark: #873215;
+      --scene-gold: #c9973e;
+      --scene-broth: #d9822b;
+      --scene-noodle: #a83c20;
+      --scene-herb: #2d7a5e;
+      --scene-leaf: #42855b;
+      --scene-shrimp: #e06d53;
+      --scene-cream: #fff7eb;
+      --scene-coffee: #4a2c1d;
+      --scene-wood: #6e4a35;
+      --scene-ceramic: #e9dfd1;
+      --scene-steam: #fcf8f2;
+
+      /* 2. Typography */
+      --font-headline: 'Noto Serif TC', 'Cormorant Garamond', serif;
+      --font-display-latin: 'Cormorant Garamond', 'Noto Serif TC', serif;
+      --font-body: 'Noto Sans TC', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Noto Sans TC', 'Plus Jakarta Sans', monospace;
+
+      /* 3. Shared Foundation Tokens */
+      --positive: #1d6356;
+      --warning: #b5893e;
+      --focus: #b84a24;
+
+      --display-size: clamp(1.9rem, 1.35rem + 1.8vw, 2.75rem);
+      --headline-size: clamp(1.25rem, 1.08rem + 0.55vw, 1.55rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      --rounded: 0.375rem;
+      --rounded-lg: 0.75rem;
+      --rounded-arch: 28px 28px 6px 6px;
+      --rounded-full: 9999px;
+
+      --soft-shadow: 0 4px 18px rgb(38 27 21 / 0.04);
+      --soft-shadow-raised: 0 10px 28px rgb(38 27 21 / 0.09);
+      --warm-hairline: 1px solid var(--outline-variant);
+      --brass-gradient: linear-gradient(90deg, var(--outline-variant), var(--secondary), var(--outline-variant));
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1280px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Hero & Typography */
+    .hero-header {
+      padding-block: var(--space-md) var(--space-sm);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .kicker-row {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.08em;
+    }
+
+    .hero-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+      margin: 0;
+      max-width: 24ch;
+    }
+
+    .hero-title em {
+      font-family: var(--font-display-latin);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--primary);
+      padding-inline: var(--space-xs);
+    }
+
+    .hero-lede {
+      margin: 0;
+      max-width: 65ch;
+      color: var(--on-surface-variant);
+      font-size: var(--body-size);
+    }
+
+    .ornament-rule {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      width: 100%;
+      max-width: 780px;
+      margin-block: var(--space-sm);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+    .ornament-rule::before,
+    .ornament-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--brass-gradient);
+    }
+
+    /* Riad Arch Metric Row */
+    .arch-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+
+    .arch-card {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-lg) var(--space-md) var(--space-md);
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .arch-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--soft-shadow-raised);
+    }
+    .arch-card.is-featured {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+    }
+    .arch-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .arch-value {
+      font-family: var(--font-display-latin);
+      font-weight: 600;
+      font-size: clamp(1.85rem, 1.4rem + 1.4vw, 2.5rem);
+      line-height: 1.05;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+    .arch-card.is-featured .arch-value {
+      color: var(--on-primary-container);
+    }
+    .arch-caption {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+    }
+
+    /* Panels & Visual Analytics Strip */
+    .analytics-strip {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+
+    .panel {
+      background: var(--surface-card);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .panel-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .panel-sub {
+      margin: var(--space-xs) 0 0;
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Badges & Buttons */
+    .badge-emerald {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border: 1px solid var(--tertiary-border);
+      padding: var(--space-xs) 0.75rem;
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-terracotta {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 1px solid var(--primary-border);
+      padding: var(--space-xs) 0.75rem;
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-sand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-xs) 0.65rem;
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+      font-size: var(--label-size);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary:hover { background: var(--on-primary-container); }
+    .btn-primary:active { transform: scale(0.98); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      background: transparent;
+      color: var(--on-surface);
+      border: 1px solid var(--outline-button);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-low);
+    }
+    .btn-secondary.is-active {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border-color: var(--tertiary);
+    }
+
+    /* Interactive Vector Map */
+    .map-stage {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm);
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .map-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--rounded);
+    }
+    .map-zone-btn {
+      cursor: pointer;
+      transition: opacity var(--dur-micro) var(--ease-out);
+    }
+    .map-zone-btn:hover { opacity: 0.88; }
+    .map-pin {
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out);
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      justify-content: space-between;
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+    }
+    .legend-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .dot-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: var(--rounded-full);
+      display: inline-block;
+    }
+
+    /* Time-of-day Rhythm & Category Bars */
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .time-slot-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .time-slot-btn:hover { background: var(--surface-container); }
+    .time-slot-btn.is-active {
+      background: var(--primary-container);
+      box-shadow: inset 0 0 0 1px var(--primary);
+    }
+    .time-slot-hours {
+      font-family: var(--font-display-latin);
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .time-slot-name {
+      font-weight: 700;
+      font-size: var(--label-size);
+    }
+    .time-slot-desc {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .cat-bars {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+    }
+    .cat-bar-row {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr) 36px;
+      align-items: center;
+      gap: var(--space-sm);
+      font-size: var(--label-size);
+    }
+    .cat-bar-track {
+      height: 10px;
+      background: var(--surface-container);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .cat-bar-fill {
+      height: 100%;
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .cat-bar-count {
+      text-align: right;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface-variant);
+    }
+
+    /* Filter Toolbar */
+    .filter-section {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .filter-controls-row {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: end;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .field-input,
+    .field-select {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      background: var(--surface-card);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+    }
+    .field-select {
+      padding-right: var(--space-xl);
+    }
+    .field-input:focus,
+    .field-select:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: -1px;
+    }
+
+    .pill-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .filter-pill {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--outline-button);
+      background: var(--surface-card);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .filter-pill:hover {
+      background: var(--surface-container-low);
+    }
+    .filter-pill.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .results-status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Main Workspace: 2/3 Directory Grid + 1/3 Sticky Scene Inspector & Pocket Tour */
+    .explorer-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(285px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .shop-card-wrapper {
+      container-type: inline-size;
+    }
+
+    .shop-card {
+      background: var(--surface-card);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .shop-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--soft-shadow-raised);
+    }
+    .shop-card.is-selected {
+      box-shadow: 0 0 0 2px var(--primary), var(--soft-shadow-raised);
+    }
+
+    .shop-scene-thumb {
+      background: var(--surface-container-low);
+      border-bottom: var(--warm-hairline);
+      position: relative;
+      overflow: hidden;
+    }
+    .shop-scene-thumb img.shop-photo {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: var(--surface-container);
+    }
+    .shop-photo-tag {
+      position: absolute;
+      right: var(--space-sm);
+      top: var(--space-sm);
+      z-index: 1;
+      padding: 3px 9px;
+      border-radius: var(--rounded-full);
+      color: white;
+      background: rgb(38 27 21 / .76);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .shop-index-tag {
+      position: absolute;
+      top: var(--space-sm);
+      left: var(--space-sm);
+      background: var(--on-surface);
+      color: var(--background);
+      font-family: var(--font-display-latin);
+      font-weight: 700;
+      font-size: var(--label-size);
+      padding: 2px 9px;
+      border-radius: var(--rounded-full);
+      font-variant-numeric: tabular-nums;
+    }
+    .shop-hours-tag {
+      position: absolute;
+      bottom: var(--space-sm);
+      right: var(--space-sm);
+      background: var(--surface-card);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: var(--rounded-full);
+    }
+
+    .shop-body {
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      flex: 1;
+    }
+
+    .shop-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      flex-wrap: wrap;
+    }
+
+    .shop-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .shop-vn-name {
+      display: block;
+      font-family: var(--font-display-latin);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .shop-scene-desc {
+      margin: 0;
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.55;
+    }
+
+    .shop-detail-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      padding: var(--space-sm);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      font-size: 0.84rem;
+    }
+    .detail-line {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-xs);
+      color: var(--on-surface);
+    }
+    .detail-line strong {
+      color: var(--on-primary-container);
+      white-space: nowrap;
+    }
+
+    .shop-actions {
+      display: flex;
+      gap: var(--space-sm);
+      margin-top: auto;
+      padding-top: var(--space-xs);
+    }
+    .shop-actions > button {
+      flex: 1;
+    }
+
+    /* Sticky Right Sidebar: Scene Inspector + Pocket Tour */
+    .inspector-aside {
+      position: sticky;
+      top: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .inspector-card {
+      background: var(--surface-card);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--rounded-arch);
+      overflow: hidden;
+      box-shadow: var(--soft-shadow-raised);
+    }
+    .inspector-visual {
+      background: var(--surface-container-low);
+      border-bottom: var(--warm-hairline);
+    }
+    .inspector-visual img.shop-photo {
+      display: block;
+      width: 100%;
+      max-height: 430px;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background: var(--surface-container);
+    }
+    .inspector-content {
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .inspector-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .callout-box {
+      background: var(--primary-container);
+      border-left: 3px solid var(--primary);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      font-size: 0.875rem;
+      color: var(--on-surface);
+    }
+
+    .pocket-panel {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .pocket-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      max-height: 260px;
+      overflow-y: auto;
+    }
+    .pocket-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-card);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      font-size: var(--label-size);
+    }
+    .pocket-item.is-visited span.pocket-name {
+      text-decoration: line-through;
+      color: var(--on-surface-variant);
+    }
+    .pocket-item-btns {
+      display: flex;
+      gap: var(--space-xs);
+    }
+    .icon-btn {
+      min-width: 36px;
+      min-height: 36px;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .icon-btn:hover { background: var(--surface-container); }
+
+    /* Field Guide & Bonus Flavors Section */
+    .guide-band {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .guide-tile {
+      background: var(--surface-card);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .guide-tile h3 {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      color: var(--on-primary-container);
+    }
+    .guide-tile p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+    }
+
+    .itinerary-toggle-row {
+      display: flex;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+    .itinerary-timeline {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .itinerary-step {
+      background: var(--surface-card);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .step-kicker {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+    }
+    .step-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      background: var(--surface-container-low);
+      border: 1px dashed var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .footer-sources {
+      border-top: var(--warm-hairline);
+      padding-top: var(--space-md);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .inline-toast {
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      font-weight: 600;
+      min-height: 1.2em;
+    }
+
+    @media (max-width: 1024px) {
+      .analytics-strip { grid-template-columns: 1fr; }
+      .explorer-workspace { grid-template-columns: 1fr; }
+      .inspector-aside { position: static; }
+      .filter-controls-row { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-sm); gap: var(--space-md); }
+      .arch-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filter-controls-row { grid-template-columns: 1fr; }
+      .time-grid { grid-template-columns: 1fr; }
+      .shop-actions { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+    <!-- Hero Header -->
+    <header class="hero-header">
+      <div class="kicker-row">
+        <i data-lucide="compass" aria-hidden="true" style="width:16px;height:16px;"></i>
+        <span>越南北部港口之都 · 百年鐵道美食漫步</span>
+      </div>
+      <h1 class="hero-title">鳳凰花城 <em>Hải Phòng</em> 美食店家與市場全指南</h1>
+      <p class="hero-lede">
+        從 1902 年法式殖民風格的海防火車站（75 Lương Khánh Thiện）出發，走進 25 家精選老字號名店、巷弄攤位與熱鬧市場。完整收錄店家實景風貌、街道地址、招牌菜色與全天候覓食節奏。
+      </p>
+      <div class="ornament-rule"><span>◆ 25 家精選名店 · 4 大歷史郡區 · 6 大道地味覺 ◆</span></div>
+    </header>
+
+    <!-- 4 Riad Arch KPI Tiles -->
+    <section class="arch-row" aria-label="海防美食概覽指標">
+      <div class="arch-card is-featured">
+        <span class="arch-label">精選店家與市場</span>
+        <span class="arch-value">25</span>
+        <span class="arch-caption">涵蓋 6 大特色分類</span>
+      </div>
+      <div class="arch-card">
+        <span class="arch-label">核心街食郡區</span>
+        <span class="arch-value">4</span>
+        <span class="arch-caption">吳權 · 黎真 · 鴻龐 · 海安</span>
+      </div>
+      <div class="arch-card">
+        <span class="arch-label">銅板庶民價位</span>
+        <span class="arch-value">3K–70K</span>
+        <span class="arch-caption">越南盾 · 建議備小額鈔票</span>
+      </div>
+      <div class="arch-card">
+        <span class="arch-label">我的口袋行程</span>
+        <span class="arch-value" id="kpi-saved-count">0</span>
+        <span class="arch-caption" id="kpi-visited-caption">尚未收藏店家</span>
+      </div>
+    </section>
+
+    <!-- Visual Map & Time Rhythm Strip -->
+    <section class="analytics-strip" aria-label="海防街區空間分佈與覓食時段分佈">
+      <!-- Left: Vector District & Station Map -->
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">海防美食街區與火車站步行微縮圖</h2>
+            <p class="panel-sub">點擊任一郡區色塊或店家圓點，立即篩選或檢視該店家實景</p>
+          </div>
+          <span class="badge-emerald">
+            <i data-lucide="train" aria-hidden="true" style="width:14px;height:14px;"></i>
+            起點：Ga Hải Phòng
+          </span>
+        </div>
+
+        <div class="map-stage">
+          <svg class="map-svg" viewBox="0 0 640 310" role="img" aria-label="海防四大美食郡區與火車站示意地圖">
+            <rect x="0" y="0" width="640" height="310" rx="8" fill="var(--scene-sky)"/>
+            <!-- Tam Bac / Riverfront curve -->
+            <path d="M 0,48 Q 160,36 310,58 T 640,42 L 640,0 L 0,0 Z" fill="var(--tertiary-container)" opacity="0.85"/>
+            <path d="M 0,48 Q 160,36 310,58 T 640,42" fill="none" stroke="var(--tertiary)" stroke-width="2" stroke-dasharray="5 4"/>
+            <text x="18" y="26" font-size="11" font-weight="700" fill="var(--on-tertiary-container)">Tam Bạc 河濱 &amp; Thế Lữ 夜間步行街 (200+ 攤位)</text>
+
+            <!-- District Zones (Clickable) -->
+            <g class="map-zone-btn" onclick="selectDistrictFromMap('Hồng Bàng')">
+              <rect x="22" y="68" width="185" height="106" rx="12" fill="var(--surface-card)" stroke="var(--secondary)" stroke-width="1.5"/>
+              <text x="34" y="88" font-size="12" font-weight="700" fill="var(--on-surface)">Hồng Bàng 鴻龐郡</text>
+              <text x="34" y="104" font-size="10" fill="var(--on-surface-variant)">大劇院 · 丁先皇 · 潘佩珠</text>
+            </g>
+
+            <g class="map-zone-btn" onclick="selectDistrictFromMap('Ngô Quyền')">
+              <rect x="222" y="68" width="225" height="122" rx="12" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="1.5"/>
+              <text x="234" y="88" font-size="12" font-weight="700" fill="var(--on-primary-container)">Ngô Quyền 吳權郡 (核心步行圈)</text>
+              <text x="234" y="104" font-size="10" fill="var(--on-surface-variant)">橋達 · 黎利 · 陳日燏 · 梁文干</text>
+            </g>
+
+            <g class="map-zone-btn" onclick="selectDistrictFromMap('Lê Chân')">
+              <rect x="22" y="188" width="320" height="104" rx="12" fill="var(--surface-container-low)" stroke="var(--tertiary)" stroke-width="1.5"/>
+              <text x="34" y="208" font-size="12" font-weight="700" fill="var(--on-tertiary-container)">Lê Chân 黎真郡 (老巷甜鹹聚落)</text>
+              <text x="34" y="224" font-size="10" fill="var(--on-surface-variant)">二徵夫人(葛長) · 行經 · 蘇效 · 藍山</text>
+            </g>
+
+            <g class="map-zone-btn" onclick="selectDistrictFromMap('Hải An')">
+              <rect x="462" y="138" width="156" height="154" rx="12" fill="var(--tertiary-container)" stroke="var(--tertiary)" stroke-width="1.5"/>
+              <text x="474" y="160" font-size="12" font-weight="700" fill="var(--on-tertiary-container)">Hải An 海安郡</text>
+              <text x="474" y="176" font-size="10" fill="var(--on-surface-variant)">吉碑街頭小吃天堂</text>
+            </g>
+
+            <!-- Arterial Roads -->
+            <line x1="160" y1="125" x2="360" y2="125" stroke="var(--outline)" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <line x1="335" y1="125" x2="335" y2="248" stroke="var(--outline)" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <line x1="342" y1="248" x2="462" y2="215" stroke="var(--outline)" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+            <!-- Hai Phong Railway Station Anchor -->
+            <g transform="translate(335, 134)">
+              <rect x="-56" y="-14" width="112" height="24" rx="12" fill="var(--on-surface)"/>
+              <text x="0" y="2" text-anchor="middle" font-size="10" font-weight="700" fill="var(--background)">★ 海防火車站 (1902)</text>
+            </g>
+
+            <!-- Dynamic Shop Pins Layer -->
+            <g id="map-pins-layer"></g>
+          </svg>
+
+          <div class="map-legend">
+            <div class="legend-items">
+              <span class="legend-dot"><span class="dot-swatch" style="background:var(--data-1);"></span>紅粉/辣麵包</span>
+              <span class="legend-dot"><span class="dot-swatch" style="background:var(--data-2);"></span>海鮮麵鍋/市場</span>
+              <span class="legend-dot"><span class="dot-swatch" style="background:var(--data-3);"></span>米粿/甜品咖啡</span>
+            </div>
+            <button type="button" class="btn-secondary" style="min-height:36px;padding:0 12px;" onclick="selectDistrictFromMap('all')">顯示全部郡區</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Right: 24H Eating Rhythm & Category Breakdown -->
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">海防 24 小時味蕾接力與分類分佈</h2>
+            <p class="panel-sub">點選時段卡片快速篩選該時段營業名店</p>
+          </div>
+          <span class="badge-terracotta" id="active-time-badge">全時段</span>
+        </div>
+
+        <div class="time-grid" role="group" aria-label="依營業時段篩選">
+          <button type="button" class="time-slot-btn" data-time="morning" onclick="toggleTimeSlot('morning')">
+            <span class="time-slot-hours">06:00 – 10:30</span>
+            <span class="time-slot-name">早市晨味 · 紅粉與粉捲</span>
+            <span class="time-slot-desc">蟹肉紅粉、七婆粉捲、梁文干市場</span>
+          </button>
+          <button type="button" class="time-slot-btn" data-time="noon" onclick="toggleTimeSlot('noon')">
+            <span class="time-slot-hours">10:30 – 14:30</span>
+            <span class="time-slot-name">午間熱食 · 春捲與蟹鍋</span>
+            <span class="time-slot-desc">方形蟹肉春捲、烤肉米線、田蟹鍋</span>
+          </button>
+          <button type="button" class="time-slot-btn" data-time="afternoon" onclick="toggleTimeSlot('afternoon')">
+            <span class="time-slot-hours">14:00 – 18:00</span>
+            <span class="time-slot-name">午後散步 · 鹹粉粿與椰咖</span>
+            <span class="time-slot-desc">葛長鹹粉粿、椰奶咖啡、吉碑市場</span>
+          </button>
+          <button type="button" class="time-slot-btn" data-time="night" onclick="toggleTimeSlot('night')">
+            <span class="time-slot-hours">18:00 – 03:30</span>
+            <span class="time-slot-name">夜市宵夜 · 脆炒與海螺</span>
+            <span class="time-slot-desc">蘇效脆炒河粉、炒螺攤、24H 老店</span>
+          </button>
+        </div>
+
+        <div class="cat-bars" id="category-bars-container" aria-label="各分類店家數量比例"></div>
+      </article>
+    </section>
+
+    <!-- Search & Category Filter Toolbar -->
+    <section class="filter-section" aria-label="美食店家搜尋與篩選">
+      <div class="filter-controls-row">
+        <div class="field-group">
+          <label class="field-label" for="search-input">關鍵字搜尋（店名、街道、招牌食材或越南語名稱）</label>
+          <input class="field-input" id="search-input" type="text" placeholder="例如：Bánh đa cua、Hàng Kênh、蝦蝦、Chí chương…" oninput="handleSearchInput(this.value)">
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="district-select">行政郡區</label>
+          <select class="field-select" id="district-select" onchange="handleDistrictChange(this.value)">
+            <option value="all">全部郡區 (25)</option>
+            <option value="Ngô Quyền">Ngô Quyền 吳權郡</option>
+            <option value="Lê Chân">Lê Chân 黎真郡</option>
+            <option value="Hồng Bàng">Hồng Bàng 鴻龐郡</option>
+            <option value="Hải An">Hải An 海安郡</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="time-select">推薦時段</label>
+          <select class="field-select" id="time-select" onchange="handleTimeChange(this.value)">
+            <option value="all">全天候時段</option>
+            <option value="morning">早市晨味 (06:00–10:30)</option>
+            <option value="noon">午間熱食 (10:30–14:30)</option>
+            <option value="afternoon">午後點心 (14:00–18:00)</option>
+            <option value="night">夜市宵夜 (18:00–03:30)</option>
+          </select>
+        </div>
+        <button type="button" class="btn-secondary" id="saved-only-btn" onclick="toggleSavedOnly()">
+          <i data-lucide="bookmark" aria-hidden="true" style="width:15px;height:15px;"></i>
+          <span>只看口袋清單</span>
+        </button>
+      </div>
+
+      <div class="pill-strip" id="category-pills" role="group" aria-label="美食特色分類"></div>
+
+      <div class="results-status-bar">
+        <span id="results-count-text">顯示全部 25 家海防精選名店與市場</span>
+        <button type="button" class="btn-secondary" style="min-height:36px;padding:0 12px;" onclick="resetAllFilters()">重設所有篩選條件</button>
+      </div>
+    </section>
+
+    <!-- Main Explorer Workspace: 25 Cards Grid + Sticky Scene Inspector & Pocket Planner -->
+    <section class="explorer-workspace" aria-label="25 家海防美食店家圖鑑與實景檢視器">
+      <div>
+        <div class="card-grid" id="shops-grid"></div>
+      </div>
+
+      <aside class="inspector-aside" aria-label="店家實景特寫與口袋行程">
+        <!-- Active Shop Scene Inspector -->
+        <div class="inspector-card" id="scene-inspector"></div>
+
+        <!-- Saved Pocket Food Tour -->
+        <div class="pocket-panel">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title" style="font-size:var(--subhead-size);">我的海防美食口袋清單</h3>
+              <p class="panel-sub">收藏想吃的店家並打勾紀錄完食進度</p>
+            </div>
+            <span class="badge-emerald" id="pocket-badge">0 家</span>
+          </div>
+          <div id="pocket-content"></div>
+          <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;">
+            <button type="button" class="btn-primary" style="flex:1;" onclick="exportPocketTour()">
+              <i data-lucide="download" aria-hidden="true" style="width:15px;height:15px;"></i>
+              <span>匯出行程清單</span>
+            </button>
+            <button type="button" class="btn-secondary" id="reset-pocket-btn" onclick="resetPocketTour(this)">清空清單</button>
+          </div>
+          <div class="inline-toast" id="pocket-toast" aria-live="polite"></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Culinary Field Guide & Walking Itineraries -->
+    <section class="guide-band" aria-label="海防在地味覺密碼與探索行程">
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title">海防味覺延伸圖鑑與在地攻略</h2>
+          <p class="panel-sub">除了 25 家核心名店，掌握這些海防特有食材與巷弄飲品，讓尋味之旅更道地</p>
+        </div>
+        <span class="badge-terracotta">港口食味手冊</span>
+      </div>
+
+      <div class="guide-grid">
+        <article class="guide-tile">
+          <h3>Chí Chương 海防靈魂辣醬</h3>
+          <p>以新鮮切碎紅辣椒、番茄與蒜泥加鹽依傳統古法發酵製成，色澤豔紅微酸辛香，是蟹肉紅粉、辣魚湯麵與海防辣麵包不可或缺的靈魂佐料。怕辣者點餐時可請店家少放。</p>
+        </article>
+        <article class="guide-tile">
+          <h3>700 年歷史手工紅米麵 Bánh đa đỏ</h3>
+          <p>海防的 Làng Côn、Hồ 與 Dư Hàng Kênh 三村擁有 700 年製麵傳統。正宗海防使用寬版新鮮紅米麵條，下鍋前以滾水快速川燙再入蟹湯，保留濃郁米香與 Q 彈口感。</p>
+        </article>
+        <article class="guide-tile">
+          <h3>巷弄必喝：菊花茶與森林綠葉凍</h3>
+          <p>飯後解膩首選！潘佩珠街與明開街一帶盛行加入甘草、金桔與蜂蜜的「Trà hoa cúc 菊花茶」（25K–50K）；市場常見的「Thạch găng 森林綠葉凍」（約 10K）則以野生林葉搓洗凝成翡翠涼凍配椰絲。</p>
+        </article>
+        <article class="guide-tile">
+          <h3>更多市場與風格咖啡補遺</h3>
+          <p>熱愛粉粿與酸肉者可走訪紅龐坊「Chợ Đổ 倒市場」與「Chợ Chu Văn An」；喜歡設計感空間則不可錯過「Here.Olong」（172 Lạch Tray）與「Ngụm」（17 Lê Đại Hành）精品咖啡廳。</p>
+        </article>
+        <article class="guide-tile">
+          <h3>冬夜暖身甜點：水錦 Sủi dìn</h3>
+          <p>受華人文化影響的海防冬季名點，將包入黑芝麻或綠豆餡的糯米湯圓煮進溫熱甜薑糖漿裡，撒上花生碎與椰絲，在微涼夜晚享用格外暖心（約 25K–50K）。</p>
+        </article>
+        <article class="guide-tile">
+          <h3>逛攤防雷與付現準則</h3>
+          <p>多數市場與街邊攤不收刷卡，務必隨身準備 10,000 至 50,000 VND 小額鈔票；建議於 08:00 或 16:00 後離峰時段逛市場，海鮮與螺類下單前先確認計價方式。</p>
+        </article>
+      </div>
+
+      <div class="ornament-rule"><span>◆ 推薦路線切換 ◆</span></div>
+
+      <div class="itinerary-toggle-row" role="group" aria-label="行程路線模式切換">
+        <button type="button" class="filter-pill is-active" id="itin-btn-1day" onclick="switchItinerary('1day')">一日暴走小吃市場線（市場＆老城精華）</button>
+        <button type="button" class="filter-pill" id="itin-btn-5day" onclick="switchItinerary('5day')">五日深度任務（城區美食＋吉婆島＆蘭哈灣）</button>
+      </div>
+      <div class="itinerary-timeline" id="itinerary-container"></div>
+    </section>
+
+    <footer class="footer-sources">
+      <strong>資料來源彙整說明</strong>
+      <span>本指南內容忠實整理自 VietNamNet（A Journey to Hai Phong through food）、Wink Hotels（Discover 10 Best Hai Phong Local Foods）、DiscoverASR（The Definitive Walking Guide for the Independent Culinary Explorer）、Vietnam Tourism Information、Vietnam Airlines 海防旅遊指南、Poste Vietnam、Visit Cat Ba、Ecotopia &amp; Co 及 YouTube《Cùng Cháu Vào Bếp》實地走訪紀錄。價格與營業時間為資料彙整時之參考值，出發前請依現場公告為準。</span>
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+
+  <script>
+    const CATEGORIES = [
+      { id: `all`, label: `全部店家與市場`, color: `var(--primary)` },
+      { id: `banh-da-cua`, label: `蟹肉紅粉 Bánh đa cua`, color: `var(--data-1)` },
+      { id: `noodle-seafood`, label: `麵食蟹鍋與海鮮`, color: `var(--data-2)` },
+      { id: `banh-mi-cay`, label: `海防辣麵包`, color: `var(--data-4)` },
+      { id: `rice-snack`, label: `米粿鹹點`, color: `var(--data-3)` },
+      { id: `cafe-sweet`, label: `椰奶咖啡與茶屋`, color: `var(--secondary)` },
+      { id: `market`, label: `在地市場聚落`, color: `var(--tertiary)` }
+    ];
+
+    const TIME_LABELS = {
+      morning: `早市晨味 (06:00–10:30)`,
+      noon: `午間熱食 (10:30–14:30)`,
+      afternoon: `午後點心 (14:00–18:00)`,
+      night: `夜市宵夜 (18:00–03:30)`
+    };
+
+    const SHOPS = [
+      {
+        id: 1,
+        name: `橋達 24 小時蟹肉紅粉`,
+        vnName: `Bánh Đa Cua Cầu Đất`,
+        category: `banh-da-cua`,
+        district: `Ngô Quyền`,
+        address: `195 Cầu Đất, Lê Lợi, Ngô Quyền, Hải Phòng`,
+        hours: `24 小時營業`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 30,000 – 60,000 VND`,
+        signature: `Bánh đa cua 蟹肉紅粉（寬條紅米麵、蟹肉、豬骨蟹殼湯、炸紅蔥、鮮蝦、五花肉、空心菜）`,
+        scene: `坐落於橋達街繁華主路，無論清晨趕車或深夜返抵市區都燈火通明。攤頭大鍋蟹湯持續冒著白煙，碗內紅、綠、金、褐五色層次分明。`,
+        stationTip: `自海防火車站步行約 8 分鐘`,
+        orderPhrase: `Cho một bát bánh đa cua thập cẩm（來一碗綜合蟹肉紅粉）`,
+        sceneType: `crab_noodle`,
+        mapX: 300,
+        mapY: 112
+      },
+      {
+        id: 2,
+        name: `奇同 1983 老字號蟹肉紅粉`,
+        vnName: `Bánh Đa Cua Kỳ Đồng`,
+        category: `banh-da-cua`,
+        district: `Hồng Bàng`,
+        address: `16 Phan Chu Trinh, Hoàng Văn Thụ, Hồng Bàng, Hải Phòng`,
+        hours: `06:00 – 19:00（部分標示至 22:00）`,
+        times: [`morning`, `noon`, `afternoon`],
+        price: `綜合招牌碗 40,000 VND`,
+        signature: `Bánh đa thập cẩm（蔞葉豬肉捲 Chả lá lốt、魚餅、牛肉丸、蝦蛄肉 Bề bề、鮮燙里肌與炸紅蔥豬油渣）`,
+        scene: `創立於 1983 年的 40 年傳奇名店（源自 26 Kỳ Đồng，現唯一據點於此），被海防旅遊局列入官方美食地圖。現場一側現搗鮮蟹備料、一側盛碗出餐，湯頭清甜不膩。`,
+        stationTip: `鄰近海防大劇院，自火車站步行約 12 分鐘`,
+        orderPhrase: `Cho một bát đầy đủ, ít hành（來一碗全配綜合碗，少蔥）`,
+        sceneType: `crab_noodle`,
+        mapX: 168,
+        mapY: 118
+      },
+      {
+        id: 3,
+        name: `皮膚科巷口蟹肉紅粉`,
+        vnName: `Bánh Đa Cua Da Liễu`,
+        category: `banh-da-cua`,
+        district: `Ngô Quyền`,
+        address: `140 Trần Phú, Ngô Quyền, Hải Phòng`,
+        hours: `06:30 – 14:00（早午市）`,
+        times: [`morning`, `noon`],
+        price: `約 35,000 – 50,000 VND`,
+        signature: `Bánh đa cua（Q 彈紅米麵條配清甜田蟹高湯、香脆豬油渣、水菠菜、蒸肉與蔞葉魚餅）`,
+        scene: `位於綠樹成蔭的陳富街上，早起的海防居民習慣坐在低矮木桌前，呼吸著現炸紅蔥頭的香氣，以一碗鮮美厚實的紅粉開啟港口城市的一天。`,
+        stationTip: `沿陳富街自火車站步行約 10 分鐘`,
+        orderPhrase: `Một bát bánh đa cua chả lá lốt（一碗蔞葉肉捲蟹肉紅粉）`,
+        sceneType: `crab_noodle`,
+        mapX: 256,
+        mapY: 132
+      },
+      {
+        id: 4,
+        name: `66 黎利 24 小時辣魚湯麵`,
+        vnName: `Bún Cá Cay 66 Lê Lợi`,
+        category: `noodle-seafood`,
+        district: `Ngô Quyền`,
+        address: `66 Lê Lợi, Máy Tơ, Ngô Quyền, Hải Phòng`,
+        hours: `24 小時營業`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 35,000 – 50,000 VND`,
+        signature: `Bún cá cay（酥炸草魚、鯖魚丸、魚骨豬骨熬湯，搭羅望子與炒番茄的微酸紅亮湯頭）`,
+        scene: `門口架設巨大的鋁製湯鍋日夜滾沸，番茄炒出的鮮紅油亮光澤與羅望子酸香撲鼻而來，炸魚塊浸湯半酥半嫩，全天候接待夜歸食客。`,
+        stationTip: `自海防火車站步行約 10 分鐘`,
+        orderPhrase: `Cho một bát bún cá cay nóng（來一碗熱騰騰的辣魚湯麵）`,
+        sceneType: `fish_hotpot`,
+        mapX: 382,
+        mapY: 108
+      },
+      {
+        id: 5,
+        name: `勝圖辣魚湯麵`,
+        vnName: `Bún Cá Cay Thắng Tồ`,
+        category: `noodle-seafood`,
+        district: `Ngô Quyền`,
+        address: `47 Lạch Tray, Ngô Quyền, Hải Phòng`,
+        hours: `06:00 – 22:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 35,000 – 50,000 VND`,
+        signature: `Bún cá cay（金黃炸魚塊、魚丸、水芹菜、雪白米線與海防 Chí chương 辣醬）`,
+        scene: `位處熱鬧的叻茶街前段，以色彩繽紛的擺盤與濃郁均衡的海陸雙骨湯頭著稱，既有鄉村田園的清爽香草，也融合海洋魚鮮。`,
+        stationTip: `自火車站沿叻茶街方向搭車約 5 分鐘`,
+        orderPhrase: `Một bát bún cá đầy đủ（一碗招牌全料魚湯麵）`,
+        sceneType: `fish_hotpot`,
+        mapX: 365,
+        mapY: 162
+      },
+      {
+        id: 6,
+        name: `雪鸞烤肉米線與方形蟹肉春捲`,
+        vnName: `Bún Chả Nem Cua Bể Tuyết Loan`,
+        category: `noodle-seafood`,
+        district: `Lê Chân`,
+        address: `32 Hàng Kênh, Trại Cau, Lê Chân, Hải Phòng`,
+        hours: `10:30 – 14:30（午間限定）`,
+        times: [`noon`],
+        price: `約 40,000 – 70,000 VND`,
+        signature: `Bún chả nem cua bể（海岸現撈海蟹蟹膏、鮮蝦、豬肉、木耳冬粉包成方形酥炸春捲，配炭烤肉串）`,
+        scene: `僅在中午營業四小時的人氣名店！攤前油鍋將厚米紙折疊的方形大春捲炸至金黃酥脆，剪開時蟹膏鮮汁熱氣騰騰，搭配炭香烤豬肉米線堪稱絕配。`,
+        stationTip: `位於行經街美食區，距火車站約 8 分鐘車程`,
+        orderPhrase: `Một suất bún chả nem cua bể（一份烤肉米線配方形蟹肉春捲）`,
+        sceneType: `crab_roll`,
+        mapX: 224,
+        mapY: 238
+      },
+      {
+        id: 7,
+        name: `阿娥方形蟹肉春捲`,
+        vnName: `Quán Nga Nem Cua Bể`,
+        category: `noodle-seafood`,
+        district: `Ngô Quyền`,
+        address: `92 Trần Nhật Duật, Cầu Đất, Ngô Quyền, Hải Phòng`,
+        hours: `07:00 – 20:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `單顆約 40,000 – 70,000 VND`,
+        signature: `Nem cua bể（厚實方形海蟹春捲，配米線、鮮生菜與酸甜魚露沾醬）`,
+        scene: `鄰近古道市場，店員熟練地將蟹肉與冬粉餡料包進方形厚米紙中現炸起鍋，外殼酥脆聲響清脆悅耳，從早到晚都能品嚐現炸美味。`,
+        stationTip: `橋達區陳日燏街，自火車站步行約 10 分鐘`,
+        orderPhrase: `Cho hai cái nem cua bể cắt sẵn（來兩顆切好的蟹肉春捲）`,
+        sceneType: `crab_roll`,
+        mapX: 332,
+        mapY: 102
+      },
+      {
+        id: 8,
+        name: `順燕方形蟹肉春捲`,
+        vnName: `Nem Cua Bể Thuận Yến`,
+        category: `noodle-seafood`,
+        district: `Ngô Quyền`,
+        address: `88 Trần Nhật Duật, Cầu Đất, Ngô Quyền, Hải Phòng`,
+        hours: `09:00 – 21:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 45,000 – 70,000 VND`,
+        signature: `Nem cua bể（外皮金黃酥脆、內餡飽滿蟹肉、木耳與冬粉，配米線與酸甜魚露）`,
+        scene: `就在阿娥隔壁的陳日燏街老店，門面熱氣蒸騰、香氣四溢，以調味精準、飽滿度十足的方形蟹春捲擄獲在地食客與攝影旅人的味蕾。`,
+        stationTip: `陳日燏街 88 號，自火車站步行約 10 分鐘`,
+        orderPhrase: `Một phần nem cua bể ăn kèm bún（一份蟹肉春捲搭米線）`,
+        sceneType: `crab_roll`,
+        mapX: 320,
+        mapY: 106
+      },
+      {
+        id: 9,
+        name: `Bống+ 淡水田蟹火鍋`,
+        vnName: `Bống+ Lẩu Cua Đồng`,
+        category: `noodle-seafood`,
+        district: `Ngô Quyền`,
+        address: `278B Lạch Tray, Đổng Quốc Bình, Ngô Quyền, Hải Phòng`,
+        hours: `09:00 – 14:00 | 16:00 – 23:30`,
+        times: [`noon`, `night`],
+        price: `聚餐鍋物依份量計價`,
+        signature: `Lẩu cua đồng（蟹肉蟹膏、番茄、醋熬成微酸鮮甜鍋底，涮牛肉、花枝、鮮蝦、魚餅與紅米麵）`,
+        scene: `空間寬敞熱鬧，專為朋友家族團聚設計。一大鍋浮滿橘紅田蟹膏的滾燙湯底端上桌，搭滿盤海陸食材與紅米麵，是海防夜晚最具儀式感的共食體驗。`,
+        stationTip: `叻茶街中段，距火車站約 8 分鐘車程`,
+        orderPhrase: `Cho một nồi lẩu cua đồng đầy đủ（來一鍋全配田蟹火鍋）`,
+        sceneType: `fish_hotpot`,
+        mapX: 410,
+        mapY: 175
+      },
+      {
+        id: 10,
+        name: `Ốc Tuyết 黎利巷口街頭炒螺`,
+        vnName: `Ốc Tuyết Hải Phòng`,
+        category: `noodle-seafood`,
+        district: `Ngô Quyền`,
+        address: `Ngõ cạnh số 27 Lê Lợi, Ngô Quyền, Hải Phòng`,
+        hours: `15:00 – 23:00`,
+        times: [`afternoon`, `night`],
+        price: `每盤約 40,000 – 80,000 VND`,
+        signature: `Các món ốc（羅望子炒螺、香茅蒸螺、椰奶炒貝、蔥油烤扇貝搭秘製沾醬）`,
+        scene: `海防被譽為越南「螺類料理首都」，這間藏於黎利街 27 號旁巷弄的名攤，傍晚起矮桌椅沿巷排開，羅望子與香茅快炒螺肉的濃香直撲而來。`,
+        stationTip: `黎利街北側巷弄，自火車站步行約 8 分鐘`,
+        orderPhrase: `Cho một đĩa ốc xào me（來一盤羅望子炒螺）`,
+        sceneType: `fish_hotpot`,
+        mapX: 368,
+        mapY: 122
+      },
+      {
+        id: 11,
+        name: `丁先皇 28 號海防辣麵包`,
+        vnName: `Bánh Mì Cay 28 Đinh Tiên Hoàng`,
+        category: `banh-mi-cay`,
+        district: `Hồng Bàng`,
+        address: `28 Đinh Tiên Hoàng, Hoàng Văn Thụ, Hồng Bàng, Hải Phòng`,
+        hours: `07:00 – 22:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 2,500 – 3,500 VND / 支`,
+        signature: `Bánh mì cay（僅拇指大細長脆麵包棒、軟滑香濃肝醬 Pâté 與靈魂辣醬 Chí chương）`,
+        scene: `列入海防旅遊局官方美食地圖的超夯名店。爐火旁現烤微黃即刻出爐，兩口一支極為涮嘴，不少旅人直接點一盤十支現吃，並購買真空包裝帶回家覆熱。`,
+        stationTip: `丁先皇街上，自火車站步行約 10 分鐘`,
+        orderPhrase: `Cho một đĩa mười cái bánh mì cay（來一盤十支辣麵包）`,
+        sceneType: `banh_mi`,
+        mapX: 118,
+        mapY: 116
+      },
+      {
+        id: 12,
+        name: `慶納老爺爺辣麵包`,
+        vnName: `Bánh Mỳ Cay Ông Già Khánh Nạp`,
+        category: `banh-mi-cay`,
+        district: `Lê Chân`,
+        address: `181 Hàng Kênh, Hàng Kênh, Lê Chân, Hải Phòng`,
+        hours: `07:00 – 22:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 3,500 – 5,000 VND / 支`,
+        signature: `Bánh mì que pa-tê cay（慢火燉煮數小時的細滑濃郁肝醬搭配火辣 Chí chương）`,
+        scene: `行經街上排隊人潮不斷的經典小店，鎮店之寶是經數小時文火慢燉的豬肝醬，抹進酥脆麵包棒中香滑不膩，配辣椒醬令人一口接一口。`,
+        stationTip: `行經街 181 號，距火車站約 8 分鐘車程`,
+        orderPhrase: `Cho mười cái pa-tê cay（來十支肝醬辣麵包）`,
+        sceneType: `banh_mi`,
+        mapX: 256,
+        mapY: 254
+      },
+      {
+        id: 13,
+        name: `翁光老字號辣麵包店`,
+        vnName: `Tiệm Bánh Mì Cay Ông Cuông`,
+        category: `banh-mi-cay`,
+        district: `Lê Chân`,
+        address: `184 Hàng Kênh, Hàng Kênh, Lê Chân, Hải Phòng`,
+        hours: `06:00 – 23:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 3,500 – 10,000 VND`,
+        signature: `Bánh mì cay（細長脆法棍抹肝醬、鹹香肉鬆與香菜，佐道地海防辣椒醬）`,
+        scene: `位於行經街 184 號的長年口碑名店，從清晨六點營業至深夜十一點，整排麵包盤疊高備貨，常有觀光客整盒購買作為海防代表伴手禮。`,
+        stationTip: `與慶納老爺爺對街相望，距車站約 8 分鐘車程`,
+        orderPhrase: `Lấy một hộp mang về và tương ớt riêng（外帶一盒，辣醬分開裝）`,
+        sceneType: `banh_mi`,
+        mapX: 268,
+        mapY: 266
+      },
+      {
+        id: 14,
+        name: `老奶奶辣麵包`,
+        vnName: `Bánh Mì Cay Bà Già`,
+        category: `banh-mi-cay`,
+        district: `Ngô Quyền`,
+        address: `57A Lê Lợi, Máy Tơ, Ngô Quyền, Hải Phòng`,
+        hours: `07:00 – 21:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 3,500 – 10,000 VND`,
+        signature: `Bánh mì cay（酥脆外皮、香濃肝醬配肉鬆與北越風味 Chí chương 辣椒醬）`,
+        scene: `坐落於黎利街頭的小巧外帶舖，麵包尺寸小到僅約兩指寬，最適合散步時拿在手上邊走邊吃，微飢時刻來幾支剛剛好。`,
+        stationTip: `黎利街 57A 號，自火車站步行約 8 分鐘`,
+        orderPhrase: `Cho năm cái ít cay（來五支少辣）`,
+        sceneType: `banh_mi`,
+        mapX: 398,
+        mapY: 124
+      },
+      {
+        id: 15,
+        name: `阿容香蕉葉碗粿`,
+        vnName: `Bánh Bèo Bà Dung`,
+        category: `rice-snack`,
+        district: `Hồng Bàng`,
+        address: `41 Lê Đại Hành, Hoàng Văn Thụ, Hồng Bàng, Hải Phòng`,
+        hours: `08:00 – 19:00`,
+        times: [`morning`, `noon`, `afternoon`],
+        price: `約 20,000 – 40,000 VND`,
+        signature: `Bánh bèo Hải Phòng（長方形香蕉葉蒸米粿、豬肉木耳炸蔥餡，搭豬骨高湯魚露與肉丸 Chả viên）`,
+        scene: `走進老城黎大行街，桌上擺著一落翠綠香蕉葉包裹的方正米粿。剝開葉片淋上溫熱酸甜肉湯魚露，再點幾顆手打肉丸，軟糯與酥脆交錯。`,
+        stationTip: `近大劇院廣場，自火車站步行約 10 分鐘`,
+        orderPhrase: `Cho một đĩa bánh bèo thêm chả viên（來一盤碗粿加肉丸）`,
+        sceneType: `rice_snack`,
+        mapX: 138,
+        mapY: 146
+      },
+      {
+        id: 16,
+        name: `七婆現蒸粉捲`,
+        vnName: `Bánh Cuốn Bà Bảy`,
+        category: `rice-snack`,
+        district: `Lê Chân`,
+        address: `66 Cát Cụt, An Biên, Lê Chân, Hải Phòng`,
+        hours: `06:00 – 10:30 | 15:00 – 22:30`,
+        times: [`morning`, `afternoon`, `night`],
+        price: `約 25,000 – 45,000 VND`,
+        signature: `Bánh cuốn（現蒸薄透米皮，包裹「細切豬肉片」與木耳快炒內餡，佐鹹香沾醬）`,
+        scene: `清晨與傍晚蒸籠白煙瀰漫整間店面，七婆堅持不用絞肉而改以細切肉片炒餡，咬下特別鮮嫩多汁，成為葛局街數十年來不變的街坊記憶。`,
+        stationTip: `葛局街老巷弄，自火車站步行約 12 分鐘`,
+        orderPhrase: `Cho một đĩa bánh cuốn nóng（來一盤現蒸熱粉捲）`,
+        sceneType: `rice_snack`,
+        mapX: 146,
+        mapY: 238
+      },
+      {
+        id: 17,
+        name: `蘇效街 428 號深夜脆炒河粉`,
+        vnName: `Bánh Đa Xào Giòn 428 Tô Hiệu`,
+        category: `rice-snack`,
+        district: `Lê Chân`,
+        address: `428 Tô Hiệu, Hồ Nam, Lê Chân, Hải Phòng`,
+        hours: `17:30 – 03:30（宵夜專場）`,
+        times: [`night`],
+        price: `約 35,000 – 55,000 VND`,
+        signature: `Bánh đa xào giòn（白米紙煎炒至外脆內軟，搭炒牛肉或豬心內臟、芥菜與酸甜魚露）`,
+        scene: `入夜五點半才點起爐火的海防知名宵夜場，大火快炒將方塊米紙煎到金黃酥脆卻保有一絲軟韌，伴隨鍋氣上桌，一直熱鬧到凌晨三點半。`,
+        stationTip: `蘇效街夜市帶，距車站約 10 分鐘車程`,
+        orderPhrase: `Một đĩa bánh đa xào giòn thịt bò（一盤牛肉脆炒河粉）`,
+        sceneType: `rice_snack`,
+        mapX: 192,
+        mapY: 274
+      },
+      {
+        id: 18,
+        name: `葛長街傳姑鹹粉粿`,
+        vnName: `Bánh Đúc Tàu Cát Dài Cô Chuyền`,
+        category: `rice-snack`,
+        district: `Lê Chân`,
+        address: `159 Hai Bà Trưng, An Biên, Lê Chân, Hải Phòng`,
+        hours: `14:00 – 18:00（下午茶限定）`,
+        times: [`afternoon`],
+        price: `約 20,000 – 40,000 VND`,
+        signature: `Bánh đúc tàu（軟嫩米糕鋪滿炒海蝦、豬五花、脆木瓜白蘿蔔與木耳，淋酸甜鹹醋醬）`,
+        scene: `每到午後兩點開攤便聚集滿滿熟客，小碗盛裝的潔白米糕鋪滿橘紅海蝦與青木瓜丁，酸、甜、鹹、脆一次入口，常於傍晚前售罄。`,
+        stationTip: `二徵夫人街（舊稱葛長街），自車站步行約 14 分鐘`,
+        orderPhrase: `Cho một bát bánh đúc tàu（來一碗海防鹹粉粿）`,
+        sceneType: `rice_snack`,
+        mapX: 72,
+        mapY: 248
+      },
+      {
+        id: 19,
+        name: `二徵夫人街 186 號二十年鹹粉粿`,
+        vnName: `Bánh Đúc Tàu 186 Hai Bà Trưng`,
+        category: `rice-snack`,
+        district: `Lê Chân`,
+        address: `186 Hai Bà Trưng, An Biên, Lê Chân, Hải Phòng`,
+        hours: `14:00 – 售完為止（每日限量 2 鍋）`,
+        times: [`afternoon`],
+        price: `15,000 – 20,000 VND`,
+        signature: `Bánh đúc tàu（蒸製柔韌米糕、薄殼海蝦、極脆豬油渣、醃白蘿蔔解膩與祖傳醋醬）`,
+        scene: `老闆娘傳承母親早年自華人習得的手藝逾 20 年，因製程極度費工每天只煮兩大鍋（約 200 碗），一碗只要銅板價就能嚐到道地海味與脆油渣。`,
+        stationTip: `緊鄰傳姑老攤，適合午後同條街一次收齊`,
+        orderPhrase: `Bát đầy đủ có tóp mỡ giòn nhé（要加脆豬油渣的全配碗）`,
+        sceneType: `rice_snack`,
+        mapX: 98,
+        mapY: 266
+      },
+      {
+        id: 20,
+        name: `老太太酸肉捲`,
+        vnName: `Nem Chua Bà Cụ`,
+        category: `rice-snack`,
+        district: `Hồng Bàng`,
+        address: `167 Phan Bội Châu, Phan Bội Châu, Hồng Bàng, Hải Phòng`,
+        hours: `09:00 – 18:00`,
+        times: [`morning`, `noon`, `afternoon`],
+        price: `約 30,000 – 50,000 VND`,
+        signature: `Nem chua（豬肉、豬皮、米糠與香料發酵的酸辣開胃肉派，配炸春捲、生菜與冰涼水果醋魚露）`,
+        scene: `藏身潘佩珠老街的懷舊小店，端上桌的碗中將爽脆春捲、微酸開胃的發酵肉派與冰涼甘甜魚露融為一體，是探索海防開胃小點必訪之處。`,
+        stationTip: `近潘佩珠街菊花茶聚落，自車站步行約 12 分鐘`,
+        orderPhrase: `Cho một bát nem chua trộn（來一碗招牌酸肉拼盤）`,
+        sceneType: `rice_snack`,
+        mapX: 82,
+        mapY: 138
+      },
+      {
+        id: 21,
+        name: `藍山街 130 號椰奶咖啡與椰漿凍`,
+        vnName: `Cà Phê Cốt Dừa Dừa Dầm 130 Lam Sơn`,
+        category: `cafe-sweet`,
+        district: `Lê Chân`,
+        address: `130 Lam Sơn, Lê Chân, Hải Phòng`,
+        hours: `13:00 – 23:00`,
+        times: [`afternoon`, `night`],
+        price: `約 25,000 – 35,000 VND`,
+        signature: `Cà phê cốt dừa & Dừa dầm（濃咖啡拌椰奶煉乳，加手工珍珠、水晶果凍、椰肉絲與脆椰片，另附碎冰碗）`,
+        scene: `社群影音爆紅的海防名店！端上桌是一杯「像甜湯一樣可以邊吃邊喝」的椰奶咖啡，客人依喜好拌入另附的碎冰碗中，香醇滑順卻完全不膩口。`,
+        stationTip: `距海防火車站約 3–4 公里（搭車約 10 分鐘）`,
+        orderPhrase: `Một cốc cà phê cốt dừa nhiều topping（一杯配料加滿的椰奶咖啡）`,
+        sceneType: `cafe_dua`,
+        mapX: 60,
+        mapY: 274
+      },
+      {
+        id: 22,
+        name: `1986 紅磚溫室庭院咖啡館`,
+        vnName: `No. 1986 Coffee & Stay`,
+        category: `cafe-sweet`,
+        district: `Hồng Bàng`,
+        address: `33 Đinh Tiên Hoàng, Hoàng Văn Thụ, Hồng Bàng, Hải Phòng`,
+        hours: `08:00 – 23:00`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 35,000 – 65,000 VND`,
+        signature: `精品手沖、復古建築溫室空間咖啡與甜點`,
+        scene: `由 LE HOUSE 建築團隊以北越傳統「烏鴉嘴」頭巾為靈感打造的三層樓 300 坪紅磚玻璃庭院。尖形生鏽鐵拱門外是車水馬龍，門內則是光影流轉的靜謐咖啡角落。`,
+        stationTip: `與 28 號辣麵包同在丁先皇街，步行即可串聯`,
+        orderPhrase: `Cho một ly cà phê sữa đá（來一杯冰煉乳咖啡）`,
+        sceneType: `cafe_brick`,
+        mapX: 102,
+        mapY: 96
+      },
+      {
+        id: 23,
+        name: `吉碑市場（街頭海鮮與炒海瓜子天堂）`,
+        vnName: `Chợ Cát Bi`,
+        category: `market`,
+        district: `Hải An`,
+        address: `34 Lý Hồng Nhật, Cát Bi, Hải An, Hải Phòng`,
+        hours: `全天開放（15:00 – 20:00 最熱鬧）`,
+        times: [`noon`, `afternoon`, `night`],
+        price: `小吃每份僅 15,000 VND 起`,
+        signature: `Giá bể xào（酸甜辣炒薄殼雙殼貝）、Bánh đa cua、Nem cua bể、Chè đen 黑豆甜湯`,
+        scene: `空間寬敞通風的海防美食殿堂！下午三點放學下班潮起人聲鼎沸，必鑽入熟食區點一盤海防獨特的「Giá bể」醋薑黃炒貝，爽脆口感難忘。`,
+        stationTip: `海安郡吉碑坊，距海防火車站約 12 分鐘車程`,
+        orderPhrase: `Cho một bát giá bể xào chua ngọt（來一碗酸甜炒海瓜子）`,
+        sceneType: `market`,
+        mapX: 540,
+        mapY: 224
+      },
+      {
+        id: 24,
+        name: `梁文干人民市場（晨間小巷食味）`,
+        vnName: `Chợ Lương Văn Can`,
+        category: `market`,
+        district: `Ngô Quyền`,
+        address: `Chợ Lương Văn Can, Máy Tơ, Ngô Quyền, Hải Phòng`,
+        hours: `06:00 – 13:00（早午市主力）`,
+        times: [`morning`, `noon`],
+        price: `每份約 10,000 – 30,000 VND`,
+        signature: `Bánh mì cay、Cháo hải sản 海鮮粥、Nộm sứa 海蜇沙拉、Dừa dầm 椰漿凍`,
+        scene: `最受在地居民依賴的住宅早市。最大樂趣在於穿梭市場周邊狹窄巷弄中的小攤位，現煮海鮮粥與熱騰騰的晨間小吃價格實惠到令人驚喜。`,
+        stationTip: `吳權郡機絲坊，自海防火車站步行約 8 分鐘`,
+        orderPhrase: `Bao nhiêu tiền một phần ạ?（請問這份多少錢？）`,
+        sceneType: `market`,
+        mapX: 416,
+        mapY: 96
+      },
+      {
+        id: 25,
+        name: `古道市場（海鮮批發與午後小吃特產）`,
+        vnName: `Chợ Cố Đạo`,
+        category: `market`,
+        district: `Ngô Quyền`,
+        address: `Đường Trần Nhật Duật, Cầu Đất, Ngô Quyền, Hải Phòng`,
+        hours: `清晨批發；14:00 – 21:00 小吃最熱鬧`,
+        times: [`morning`, `noon`, `afternoon`, `night`],
+        price: `約 20,000 – 70,000 VND`,
+        signature: `Nem cua bể 蟹肉春捲、Bánh bèo、各式海產乾貨伴手禮`,
+        scene: `市中心極具歷史感的集市，上午是農產與海產批發重鎮，一到下午便華麗轉身為熱鬧小吃聚落，適合品嚐現炸蟹春捲並順道採購伴手禮。`,
+        stationTip: `橋達坊陳日燏街，自火車站步行約 10 分鐘`,
+        orderPhrase: `Gói mang về giúp em nhé（請幫我打包外帶）`,
+        sceneType: `market`,
+        mapX: 342,
+        mapY: 86
+      }
+    ];
+
+    const SHOP_PHOTOS = {
+      1: { src: `https://hpbook.thietbiytegiadinh.vn/2024-08/050824_153039787.jpg`, alt: `195 Cầu Đất 店家實景照片`, label: `實景店家` },
+      2: { src: `https://hpbook.thietbiytegiadinh.vn/2024-09/010924_085038020.jpg`, alt: `16 Phan Chu Trinh 店家實景照片`, label: `實景店家` },
+      3: { src: `https://peuplesdumekong.com/upload/images/Blog/banh-da-cua-hai-phong.jpg`, alt: `海防蟹肉紅粉料理參考照片`, label: `招牌料理` },
+      4: { src: `https://media.2dep.vn/upload/thuhuyennt/2021/06/18/oanh-tac-3-quan-bun-ca-cay-hai-phong-ngon-quen-loi-ve-1-1623985694.jpg`, alt: `海防辣魚湯麵料理照片`, label: `招牌料理` },
+      5: { src: `https://static.vinwonders.com/production/bun-ca-cay-hai-phong-3-768x808.jpeg`, alt: `海防辣魚湯麵料理照片`, label: `招牌料理` },
+      6: { src: `https://thangbomquan.com/data/product/cooky-recipe-cover-r47162.jpg`, alt: `越南方形蟹肉春捲料理照片`, label: `招牌料理` },
+      7: { src: `https://luhanhvietnam.com.vn/du-lich/vnt_upload/news/02_2023/quan-nem-cua-be-hai-phong-cho-co-dao_.jpg`, alt: `海防蟹肉春捲料理照片`, label: `招牌料理` },
+      8: { src: `https://vietnamfoodmap.com/web/image/product.template/1596/image_1024?unique=ede7942`, alt: `海防蟹肉紅粉料理參考照片`, label: `招牌料理` },
+      9: { src: `https://cdn.realtech.com.vn/uploads/gostay/news/3928/quan-an-ngon-tai-hai-phong.jpg`, alt: `海防海鮮料理與火鍋參考照片`, label: `招牌料理` },
+      10: { src: `https://down-vn.img.susercontent.com/vn-11134513-7r98o-lsttmoi6q9i10a%40resize_ss640x400`, alt: `海防街頭炒螺料理照片`, label: `招牌料理` },
+      11: { src: `https://giadinh.mediacdn.vn/296230595582509056/2022/8/24/banh-mi-cay-hp-anh-susanhom-16612397469262072224207-1661309960540-166130996158397851254.jpg`, alt: `海防辣麵包料理照片`, label: `招牌料理` },
+      12: { src: `https://kenh14cdn.com/203336854389633024/2022/8/23/photo-3-16612543506251992846196.jpg`, alt: `海防辣麵包料理照片`, label: `招牌料理` },
+      13: { src: `https://datvere24h.com/uploads/NewFolder/banh-my--cay--ong--cuong--hai--phong.jpg`, alt: `翁光辣麵包店門面實景`, label: `實景店家` },
+      14: { src: `https://media.mia.vn/uploads/blog-du-lich/ngat-ngay-voi-banh-mi-cay-ba-gia-hai-phong-chi-tu-2000-dong-mot-o-10-1648438570.jpg`, alt: `老奶奶辣麵包店門面實景`, label: `實景店家` },
+      15: { src: `https://catbaexpress.com/upload/images/banh-beo-hai-phong.jpg`, alt: `海防香蕉葉碗粿料理照片`, label: `招牌料理` },
+      16: { src: `https://i.vietgiaitri.com/2021/8/6/cach-pha-nuoc-cham-banh-cuon-hai-phong-ngon-nhat-f45-5939284.jpg`, alt: `海防現蒸粉捲料理照片`, label: `招牌料理` },
+      17: { src: `https://cdn.tgdd.vn/2021/08/CookProductThumb/e2c272674711b04fe900-620x620.jpg`, alt: `海防炒紅米麵料理照片`, label: `招牌料理` },
+      18: { src: `https://statics.vinpearl.com/banh-duc-tau-hai-phong-7_1630682810.jpg`, alt: `海防鹹粉粿料理照片`, label: `招牌料理` },
+      19: { src: `https://visitcatba.com.vn/google_docs_media/post/post-5951/AD_4nXf-bHBTef5JKbGl3uKdj32NKOoKQlJBc07qz-xNtRNQH7GKtwm7OXpZLNXetzE-kG-mwfUKnE3smhHaNgoPHKoYSDYLrVxmZHWbB3SENp_Hms7-VuG4zfIZYrBGHlACXi8BDOzmy065_Vke6kb_VS5S_6ELucZAPBfdiSli1RbPE1lOxJM.jpg`, alt: `海防鹹粉粿料理照片`, label: `招牌料理` },
+      20: { src: `https://danviet.ex-cdn.com/files/f1/296231569849192448/2021/11/16/mon-nem-gion-san-sat-chan-nuoc-giam-bi-truyen-khach-xi-xup-hup-o-hai-phong-5-1637038498313-1637038498912662605929.jpg`, alt: `海防酸肉捲料理照片`, label: `招牌料理` },
+      21: { src: `https://attachment.momocdn.net/common/u/2e02fb5fe4f64fb55bc713540643c6f8eae702d101cea8c59afc49cfc505fc37/b11e3c1f-b4ac-4f55-8689-f28f235baa18pajgyq_s.jpeg`, alt: `海防椰奶咖啡照片`, label: `招牌料理` },
+      22: { src: `https://dulichvietnam.com.vn/vnt_upload/news/07_2025/quan_dua_dam_ngon_tai_hai_phong_2.jpg`, alt: `海防椰奶甜品照片`, label: `招牌料理` },
+      23: { src: `https://nqs.1cdn.vn/2024/01/17/static-images.vnncdn.net-files-publish-2024-1-17-_w-cho-cat-bi-16-1-428.jpg`, alt: `吉碑市場熟食攤實景`, label: `市場實景` },
+      24: { src: `https://img.docbao.vn/images/uploads/2024/01/09/w-cho-luong-van-can-6-518.jpg`, alt: `梁文干市場街景照片`, label: `市場實景` },
+      25: { src: `https://tq1.mediacdn.vn/203336854389633024/2022/8/10/auy1587605640-1660111962150614227121.jpg`, alt: `越南傳統甜品攤料理照片`, label: `招牌料理` }
+    };
+
+    const ITINERARIES = {
+      '1day': [
+        { kicker: `08:00 · 晨間喚醒`, title: `梁文干市場 & 奇同蟹肉紅粉`, desc: `從 75 Lương Khánh Thiện 火車站散步出發，在梁文干市場或 16 Phan Chu Trinh 品嚐熱騰騰的 Bánh đa cua 紅粉、七婆現蒸粉捲與辣麵包。` },
+        { kicker: `12:00 · 午間雙饗`, title: `雪鸞烤肉米線 & 吉碑市場`, desc: `中午搶先到 32 Hàng Kênh 吃每日僅開四小時的方形蟹肉春捲，接著前往吉碑市場寬敞座位區大啖 Giá bể 炒海瓜子與黑豆甜湯。` },
+        { kicker: `15:30 · 午後點心`, title: `二徵夫人街鹹粉粿 & 1986 咖啡`, desc: `下午兩點準時走進 159 或 186 Hai Bà Trưng 品嚐限量鹹粉粿，再到 33 Đinh Tiên Hoàng 紅磚溫室咖啡館避暑喝椰奶咖啡。` },
+        { kicker: `19:00 · 夜市收尾`, title: `Thế Lữ 河濱步行街 & 宵夜脆炒`, desc: `夜幕降臨後漫步 Tam Bạc 河濱超過 200 攤位的步行街，再到 27 Lê Lợi 巷弄吃炒螺或 428 Tô Hiệu 品嚐酥脆炒河粉。` }
+      ],
+      '5day': [
+        { kicker: `DAY 1 · 城市建築與河畔`, title: `杜杭寺、海防大劇院 & Tam Bạc 湖`, desc: `上午參訪古剎杜杭寺（Chùa Dư Hàng），午後欣賞法式海防大劇院並沿丁先皇街吃 28 號辣麵包，夜晚於 Tam Bạc 湖畔享受街頭美食。` },
+        { kicker: `DAY 2 · 離島山林`, title: `吉婆島國家公園 & 貓科海灘`, desc: `清晨搭渡輪前往吉婆島（或搭太陽世界纜車），午後健行探索國家公園生態，傍晚於 Cát Cò 海灘享用現撈海鮮晚餐。` },
+        { kicker: `DAY 3 · 海灣奇景`, title: `蘭哈灣 Lan Ha Bay 划舟巡航`, desc: `全日預訂遊船探索以石灰岩喀斯特峰林與清澈碧水聞名的蘭哈灣，體驗海上獨木舟與海灣戲水。` },
+        { kicker: `DAY 4 · 殖民歷史巡禮`, title: `海防博物館、陳富街 & 葛長街`, desc: `上午走訪海防博物館認識港口歷史，午後漫步陳富街與范五老街建築群，順道踩點老字號蟹肉紅粉與米粿名店。` },
+        { kicker: `DAY 5 · 採購收心`, title: `Sắt 市場、叻茶街與古道伴手禮`, desc: `上午前往 Chợ Sắt 與古道市場採購伴手禮與真空辣麵包，午後沿叻茶街逛特色咖啡廳，為五日任務畫下句點。` }
+      ]
+    };
+
+    // App State
+    let state = {
+      search: ``,
+      category: `all`,
+      district: `all`,
+      time: `all`,
+      savedOnly: false,
+      selectedId: 1,
+      savedIds: [1, 11, 21],
+      visitedIds: [],
+      itineraryMode: `1day`
+    };
+
+    // GitHub Pages / static hosting persistence (with safe fallback).
+    const STORAGE_KEY = `haiphong-food-guide-state-v1`;
+
+    function getCategoryMeta(catId) {
+      return CATEGORIES.find(function (c) { return c.id === catId; }) || CATEGORIES[0];
+    }
+
+    // Bespoke Multi-Layered Vector Scene Illustrations (Zero external images, pure SVG using CSS variables)
+    function renderSceneSvg(sceneType, large) {
+      const w = large ? 420 : 320;
+      const h = large ? 190 : 148;
+      if (sceneType === `crab_noodle`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.68}" width="${w}" height="${h * 0.32}" fill="var(--surface-container-high)"/>
+          <!-- Colonial wall window arch background -->
+          <path d="M 24,${h * 0.68} L 24,28 A 38,38 0 0 1 100,28 L 100,${h * 0.68} Z" fill="var(--surface-card)" stroke="var(--outline-variant)" stroke-width="1.5"/>
+          <path d="M 34,${h * 0.68} L 34,34 A 28,28 0 0 1 90,34 L 90,${h * 0.68} Z" fill="var(--primary-container)" opacity="0.7"/>
+          <!-- Steam curls -->
+          <path d="M ${w * 0.45},38 Q ${w * 0.42},25 ${w * 0.47},14" fill="none" stroke="var(--scene-steam)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M ${w * 0.55},34 Q ${w * 0.58},21 ${w * 0.53},10" fill="none" stroke="var(--scene-steam)" stroke-width="3" stroke-linecap="round"/>
+          <!-- Ceramic Bowl -->
+          <ellipse cx="${w * 0.52}" cy="${h * 0.66}" rx="68" ry="26" fill="var(--scene-ceramic)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <path d="M ${w * 0.52 - 68},${h * 0.66} Q ${w * 0.52},${h * 0.98} ${w * 0.52 + 68},${h * 0.66} Z" fill="var(--tertiary)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <!-- Broth & Red Banh Da Noodles -->
+          <ellipse cx="${w * 0.52}" cy="${h * 0.63}" rx="60" ry="19" fill="var(--scene-broth)"/>
+          <path d="M ${w * 0.52 - 42},${h * 0.63} Q ${w * 0.52 - 15},${h * 0.55} ${w * 0.52 + 10},${h * 0.65} T ${w * 0.52 + 45},${h * 0.61}" fill="none" stroke="var(--scene-noodle)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M ${w * 0.52 - 36},${h * 0.68} Q ${w * 0.52},${h * 0.72} ${w * 0.52 + 38},${h * 0.66}" fill="none" stroke="var(--scene-noodle)" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Toppings: Cha la lot green rolls, crab roe, shrimp, water spinach -->
+          <ellipse cx="${w * 0.52 - 22}" cy="${h * 0.58}" rx="12" ry="7" fill="var(--scene-herb)" stroke="var(--on-surface)" stroke-width="1"/>
+          <ellipse cx="${w * 0.52 + 20}" cy="${h * 0.58}" rx="14" ry="8" fill="var(--scene-gold)" stroke="var(--on-surface)" stroke-width="1"/>
+          <path d="M ${w * 0.52 - 5},${h * 0.53} C ${w * 0.52 + 8},${h * 0.48} ${w * 0.52 + 16},${h * 0.57} ${w * 0.52 + 4},${h * 0.61}" fill="var(--scene-shrimp)" stroke="var(--on-surface)" stroke-width="1"/>
+          <circle cx="${w * 0.52 - 34}" cy="${h * 0.64}" r="4" fill="var(--scene-leaf)"/>
+          <circle cx="${w * 0.52 + 34}" cy="${h * 0.64}" r="4" fill="var(--scene-leaf)"/>
+          <!-- Chi chuong chili jar -->
+          <rect x="${w - 64}" y="${h * 0.54}" width="26" height="32" rx="4" fill="var(--primary)" stroke="var(--on-surface)" stroke-width="1.4"/>
+          <rect x="${w - 61}" y="${h * 0.49}" width="20" height="6" rx="2" fill="var(--on-surface)"/>
+          <!-- Chopsticks -->
+          <line x1="${w * 0.66}" y1="${h * 0.40}" x2="${w * 0.88}" y2="${h * 0.52}" stroke="var(--scene-wood)" stroke-width="3" stroke-linecap="round"/>
+          <line x1="${w * 0.67}" y1="${h * 0.45}" x2="${w * 0.88}" y2="${h * 0.57}" stroke="var(--scene-wood)" stroke-width="3" stroke-linecap="round"/>
+        </svg>`;
+      }
+      if (sceneType === `banh_mi`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.70}" width="${w}" height="${h * 0.30}" fill="var(--surface-container-high)"/>
+          <!-- Terracotta Brick Bakery Oven -->
+          <path d="M 20,${h * 0.70} L 20,42 A 54,48 0 0 1 128,42 L 128,${h * 0.70} Z" fill="var(--scene-brick)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <path d="M 46,${h * 0.70} L 46,56 A 28,26 0 0 1 102,56 L 102,${h * 0.70} Z" fill="var(--scene-coffee)"/>
+          <ellipse cx="74" cy="${h * 0.68}" rx="20" ry="7" fill="var(--scene-broth)" opacity="0.85"/>
+          <!-- Bamboo Tray with Slender Banh Mi Que sticks -->
+          <ellipse cx="${w * 0.63}" cy="${h * 0.74}" rx="76" ry="22" fill="var(--scene-gold)" stroke="var(--scene-wood)" stroke-width="1.8"/>
+          <g transform="rotate(-12 ${w * 0.63} ${h * 0.65})">
+            <rect x="${w * 0.44}" y="${h * 0.54}" width="112" height="14" rx="7" fill="var(--scene-broth)" stroke="var(--on-surface)" stroke-width="1.2"/>
+            <line x1="${w * 0.47}" y1="${h * 0.61}" x2="${w * 0.76}" y2="${h * 0.61}" stroke="var(--primary)" stroke-width="3"/>
+            <rect x="${w * 0.46}" y="${h * 0.65}" width="114" height="14" rx="7" fill="var(--scene-gold)" stroke="var(--on-surface)" stroke-width="1.2"/>
+            <rect x="${w * 0.48}" y="${h * 0.76}" width="110" height="13" rx="6.5" fill="var(--scene-broth)" stroke="var(--on-surface)" stroke-width="1.2"/>
+          </g>
+          <!-- Chi chuong bottle -->
+          <rect x="${w - 46}" y="${h * 0.44}" width="20" height="44" rx="4" fill="var(--primary)" stroke="var(--on-surface)" stroke-width="1.3"/>
+          <polygon points="${w - 40},${h * 0.44} ${w - 32},${h * 0.44} ${w - 36},${h * 0.33}" fill="var(--primary)" stroke="var(--on-surface)" stroke-width="1"/>
+        </svg>`;
+      }
+      if (sceneType === `crab_roll`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.68}" width="${w}" height="${h * 0.32}" fill="var(--surface-container-high)"/>
+          <!-- Woven Bamboo Basket with Banana Leaf -->
+          <ellipse cx="${w * 0.44}" cy="${h * 0.64}" rx="86" ry="34" fill="var(--scene-gold)" stroke="var(--scene-wood)" stroke-width="2"/>
+          <ellipse cx="${w * 0.44}" cy="${h * 0.62}" rx="74" ry="26" fill="var(--scene-leaf)"/>
+          <!-- Iconic Square Nem Cua Be rolls -->
+          <g stroke="var(--on-surface)" stroke-width="1.4">
+            <rect x="${w * 0.30}" y="${h * 0.44}" width="38" height="34" rx="4" fill="var(--scene-broth)"/>
+            <line x1="${w * 0.30}" y1="${h * 0.61}" x2="${w * 0.30 + 38}" y2="${h * 0.61}" stroke="var(--scene-brick-dark)" stroke-dasharray="3 2"/>
+            <rect x="${w * 0.44}" y="${h * 0.48}" width="38" height="34" rx="4" fill="var(--scene-gold)"/>
+            <line x1="${w * 0.44 + 19}" y1="${h * 0.48}" x2="${w * 0.44 + 19}" y2="${h * 0.48 + 34}" stroke="var(--scene-brick-dark)" stroke-dasharray="3 2"/>
+          </g>
+          <!-- Vermicelli coils & herbs -->
+          <circle cx="${w * 0.25}" cy="${h * 0.64}" r="12" fill="var(--scene-cream)" stroke="var(--outline)" stroke-width="1"/>
+          <circle cx="${w * 0.60}" cy="${h * 0.62}" r="9" fill="var(--scene-herb)"/>
+          <!-- Fish sauce dipping bowl -->
+          <ellipse cx="${w * 0.80}" cy="${h * 0.72}" rx="28" ry="12" fill="var(--scene-ceramic)" stroke="var(--on-surface)" stroke-width="1.4"/>
+          <ellipse cx="${w * 0.80}" cy="${h * 0.70}" rx="22" ry="8" fill="var(--scene-broth)"/>
+          <circle cx="${w * 0.78}" cy="${h * 0.70}" r="2.5" fill="var(--primary)"/>
+          <circle cx="${w * 0.83}" cy="${h * 0.71}" r="2.5" fill="var(--primary)"/>
+        </svg>`;
+      }
+      if (sceneType === `fish_hotpot`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.68}" width="${w}" height="${h * 0.32}" fill="var(--surface-container-high)"/>
+          <!-- Warm glowing brazier / pot base -->
+          <rect x="${w * 0.32}" y="${h * 0.62}" width="${w * 0.36}" height="28" rx="6" fill="var(--scene-brick-dark)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <circle cx="${w * 0.45}" cy="${h * 0.76}" r="5" fill="var(--scene-broth)"/>
+          <circle cx="${w * 0.55}" cy="${h * 0.76}" r="5" fill="var(--primary)"/>
+          <!-- Bubbling Broth Pot -->
+          <ellipse cx="${w * 0.50}" cy="${h * 0.52}" rx="74" ry="24" fill="var(--scene-ceramic)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <ellipse cx="${w * 0.50}" cy="${h * 0.50}" rx="64" ry="18" fill="var(--primary)"/>
+          <!-- Golden fried fish, tomato slices, herbs, shells -->
+          <rect x="${w * 0.38}" y="${h * 0.44}" width="26" height="14" rx="4" fill="var(--scene-gold)" stroke="var(--on-surface)" stroke-width="1"/>
+          <circle cx="${w * 0.56}" cy="${h * 0.48}" r="9" fill="var(--scene-shrimp)" stroke="var(--on-surface)" stroke-width="1"/>
+          <ellipse cx="${w * 0.48}" cy="${h * 0.56}" rx="12" ry="6" fill="var(--scene-leaf)"/>
+          <!-- Side plate of greens -->
+          <ellipse cx="${w * 0.84}" cy="${h * 0.74}" rx="28" ry="11" fill="var(--scene-herb)" stroke="var(--on-surface)" stroke-width="1.2"/>
+          <!-- Steam -->
+          <path d="M ${w * 0.44},32 Q ${w * 0.41},20 ${w * 0.45},10" fill="none" stroke="var(--scene-steam)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M ${w * 0.56},30 Q ${w * 0.59},18 ${w * 0.55},8" fill="none" stroke="var(--scene-steam)" stroke-width="3" stroke-linecap="round"/>
+        </svg>`;
+      }
+      if (sceneType === `rice_snack`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.68}" width="${w}" height="${h * 0.32}" fill="var(--surface-container-high)"/>
+          <!-- Bamboo Steamer or Rice Flan Bowl -->
+          <ellipse cx="${w * 0.40}" cy="${h * 0.64}" rx="64" ry="22" fill="var(--scene-ceramic)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <path d="M ${w * 0.40 - 64},${h * 0.64} Q ${w * 0.40},${h * 0.92} ${w * 0.40 + 64},${h * 0.64} Z" fill="var(--primary-container)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <!-- Soft white rice cake base with shrimp & crispy pork crackling -->
+          <ellipse cx="${w * 0.40}" cy="${h * 0.61}" rx="54" ry="16" fill="var(--scene-cream)"/>
+          <path d="M ${w * 0.34},${h * 0.58} C ${w * 0.38},${h * 0.51} ${w * 0.44},${h * 0.56} ${w * 0.40},${h * 0.63}" fill="var(--scene-shrimp)" stroke="var(--on-surface)" stroke-width="1"/>
+          <rect x="${w * 0.44}" y="${h * 0.56}" width="11" height="9" rx="2" fill="var(--scene-gold)" stroke="var(--on-surface)" stroke-width="1"/>
+          <circle cx="${w * 0.33}" cy="${h * 0.62}" r="4" fill="var(--scene-herb)"/>
+          <!-- Banana leaf wrapped Banh Beo beside it -->
+          <g transform="translate(${w * 0.64}, ${h * 0.48})">
+            <rect x="0" y="14" width="66" height="32" rx="6" fill="var(--scene-leaf)" stroke="var(--on-surface)" stroke-width="1.4"/>
+            <line x1="0" y1="30" x2="66" y2="30" stroke="var(--scene-gold)" stroke-width="2"/>
+            <rect x="22" y="10" width="22" height="40" rx="3" fill="var(--scene-herb)" stroke="var(--on-surface)" stroke-width="1"/>
+          </g>
+        </svg>`;
+      }
+      if (sceneType === `cafe_dua`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.70}" width="${w}" height="${h * 0.30}" fill="var(--surface-container-high)"/>
+          <!-- Tall glass of Coconut Coffee with layers -->
+          <path d="M ${w * 0.36},30 L ${w * 0.48},30 L ${w * 0.46},${h * 0.76} L ${w * 0.38},${h * 0.76} Z" fill="var(--scene-cream)" stroke="var(--on-surface)" stroke-width="1.6"/>
+          <rect x="${w * 0.385}" y="${h * 0.54}" width="${w * 0.075}" height="${h * 0.21}" fill="var(--scene-coffee)"/>
+          <ellipse cx="${w * 0.42}" cy="34" rx="20" ry="7" fill="var(--scene-cream)" stroke="var(--outline)" stroke-width="1"/>
+          <!-- Tapioca pearls & shredded coconut -->
+          <circle cx="${w * 0.40}" cy="${h * 0.48}" r="3.5" fill="var(--on-surface)"/>
+          <circle cx="${w * 0.44}" cy="${h * 0.50}" r="3.5" fill="var(--on-surface)"/>
+          <circle cx="${w * 0.42}" cy="${h * 0.44}" r="3.5" fill="var(--tertiary)"/>
+          <!-- Crushed ice bowl alongside (authentic 130 Lam Son style) -->
+          <ellipse cx="${w * 0.68}" cy="${h * 0.68}" rx="34" ry="14" fill="var(--scene-ceramic)" stroke="var(--on-surface)" stroke-width="1.4"/>
+          <polygon points="${w * 0.68 - 22},${h * 0.66} ${w * 0.68},${h * 0.48} ${w * 0.68 + 22},${h * 0.66}" fill="var(--tertiary-container)" stroke="var(--outline)" stroke-width="1"/>
+          <!-- Straw -->
+          <line x1="${w * 0.44}" y1="14" x2="${w * 0.41}" y2="${h * 0.66}" stroke="var(--primary)" stroke-width="3" stroke-linecap="round"/>
+        </svg>`;
+      }
+      if (sceneType === `cafe_brick`) {
+        return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+          <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+          <rect x="0" y="${h * 0.76}" width="${w}" height="${h * 0.24}" fill="var(--surface-container-high)"/>
+          <!-- No. 1986 Angled Red Brick & Glass Greenhouse Architecture -->
+          <polygon points="36,${h * 0.76} 98,22 152,${h * 0.76}" fill="var(--scene-brick)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <polygon points="152,${h * 0.76} 216,28 284,${h * 0.76}" fill="var(--scene-brick-dark)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <!-- Glass Atrium Core -->
+          <polygon points="116,${h * 0.76} 152,32 192,${h * 0.76}" fill="var(--tertiary-container)" stroke="var(--on-surface)" stroke-width="1.5"/>
+          <line x1="152" y1="32" x2="152" y2="${h * 0.76}" stroke="var(--on-surface)" stroke-width="1.2"/>
+          <!-- Rust-iron Pointed Arch Entrance -->
+          <path d="M 134,${h * 0.76} L 134,92 Q 152,66 170,92 L 170,${h * 0.76} Z" fill="var(--scene-coffee)"/>
+          <!-- Potted tropical palms -->
+          <circle cx="62" cy="${h * 0.68}" r="12" fill="var(--scene-herb)"/>
+          <circle cx="${w - 60}" cy="${h * 0.68}" r="14" fill="var(--scene-leaf)"/>
+        </svg>`;
+      }
+      // market
+      return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">
+        <rect width="${w}" height="${h}" fill="var(--scene-sky)"/>
+        <rect x="0" y="${h * 0.70}" width="${w}" height="${h * 0.30}" fill="var(--surface-container-high)"/>
+        <!-- Market Canopy & Striped Awnings -->
+        <polygon points="24,52 ${w - 24},52 ${w - 12},78 12,78" fill="var(--primary)" stroke="var(--on-surface)" stroke-width="1.5"/>
+        <rect x="28" y="78" width="44" height="14" fill="var(--scene-cream)" stroke="var(--on-surface)" stroke-width="1"/>
+        <rect x="72" y="78" width="44" height="14" fill="var(--tertiary)" stroke="var(--on-surface)" stroke-width="1"/>
+        <rect x="116" y="78" width="44" height="14" fill="var(--scene-cream)" stroke="var(--on-surface)" stroke-width="1"/>
+        <rect x="160" y="78" width="44" height="14" fill="var(--tertiary)" stroke="var(--on-surface)" stroke-width="1"/>
+        <rect x="204" y="78" width="44" height="14" fill="var(--scene-cream)" stroke="var(--on-surface)" stroke-width="1"/>
+        <rect x="248" y="78" width="44" height="14" fill="var(--tertiary)" stroke="var(--on-surface)" stroke-width="1"/>
+        <!-- Hanging warm market bulbs -->
+        <circle cx="80" cy="40" r="6" fill="var(--scene-gold)"/>
+        <circle cx="160" cy="34" r="6" fill="var(--scene-gold)"/>
+        <circle cx="240" cy="40" r="6" fill="var(--scene-gold)"/>
+        <!-- Bamboo Seafood & Snack Baskets -->
+        <ellipse cx="86" cy="${h * 0.76}" rx="34" ry="14" fill="var(--scene-gold)" stroke="var(--scene-wood)" stroke-width="1.5"/>
+        <circle cx="78" cy="${h * 0.73}" r="5" fill="var(--scene-shrimp)"/>
+        <circle cx="92" cy="${h * 0.74}" r="5" fill="var(--scene-shrimp)"/>
+        <ellipse cx="${w * 0.56}" cy="${h * 0.76}" rx="34" ry="14" fill="var(--scene-gold)" stroke="var(--scene-wood)" stroke-width="1.5"/>
+        <ellipse cx="${w * 0.56}" cy="${h * 0.73}" rx="20" ry="7" fill="var(--scene-herb)"/>
+        <ellipse cx="${w - 64}" cy="${h * 0.76}" rx="28" ry="12" fill="var(--scene-ceramic)" stroke="var(--on-surface)" stroke-width="1.4"/>
+      </svg>`;
+    }
+
+    function getFilteredShops() {
+      const q = state.search.trim().toLowerCase();
+      return SHOPS.filter(function (s) {
+        if (state.category !== `all` && s.category !== state.category) return false;
+        if (state.district !== `all` && s.district !== state.district) return false;
+        if (state.time !== `all` && s.times.indexOf(state.time) === -1) return false;
+        if (state.savedOnly && state.savedIds.indexOf(s.id) === -1) return false;
+        if (q) {
+          const hay = `${s.name} ${s.vnName} ${s.address} ${s.signature} ${s.scene} ${s.district}`.toLowerCase();
+          if (hay.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderCategoryPills() {
+      const container = document.getElementById(`category-pills`);
+      if (!container) return;
+      const html = CATEGORIES.map(function (cat) {
+        const count = cat.id === `all`
+          ? SHOPS.length
+          : SHOPS.filter(function (s) { return s.category === cat.id; }).length;
+        const activeCls = state.category === cat.id ? ` is-active` : ``;
+        return `<button type="button" class="filter-pill${activeCls}" onclick="setCategory('${cat.id}')">${cat.label} (${count})</button>`;
+      }).join(``);
+      container.innerHTML = html;
+    }
+
+    function renderCategoryBars() {
+      const container = document.getElementById(`category-bars-container`);
+      if (!container) return;
+      const maxCount = 7;
+      const bars = CATEGORIES.slice(1).map(function (cat) {
+        const count = SHOPS.filter(function (s) { return s.category === cat.id; }).length;
+        const pct = Math.round((count / maxCount) * 100);
+        return `<div class="cat-bar-row">
+          <span>${cat.label.split(` `)[0]}</span>
+          <div class="cat-bar-track"><div class="cat-bar-fill" style="width:${pct}%;background:${cat.color};"></div></div>
+          <span class="cat-bar-count">${count}</span>
+        </div>`;
+      }).join(``);
+      container.innerHTML = bars;
+    }
+
+    function renderMapPins() {
+      const layer = document.getElementById(`map-pins-layer`);
+      if (!layer) return;
+      const filtered = getFilteredShops();
+      const filteredIds = filtered.map(function (s) { return s.id; });
+      const pins = SHOPS.map(function (s) {
+        const isShown = filteredIds.indexOf(s.id) !== -1;
+        const isSelected = state.selectedId === s.id;
+        let fillColor = `var(--data-1)`;
+        if (s.category === `noodle-seafood` || s.category === `market`) fillColor = `var(--data-2)`;
+        if (s.category === `rice-snack` || s.category === `cafe-sweet`) fillColor = `var(--data-3)`;
+        const r = isSelected ? 9 : (isShown ? 6.5 : 4.5);
+        const opacity = isShown ? 1 : 0.28;
+        const stroke = isSelected ? `var(--on-surface)` : `var(--surface-card)`;
+        const strokeW = isSelected ? 2.5 : 1.5;
+        return `<g class="map-pin" opacity="${opacity}" onclick="selectShop(${s.id})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectShop(${s.id});}" role="button" tabindex="0" aria-label="${s.name}">
+          <circle cx="${s.mapX}" cy="${s.mapY}" r="${r}" fill="${fillColor}" stroke="${stroke}" stroke-width="${strokeW}"/>
+          ${isSelected ? `<text x="${s.mapX}" y="${s.mapY - 12}" text-anchor="middle" font-size="10" font-weight="700" fill="var(--on-surface)">#${s.id} ${s.name}</text>` : ``}
+        </g>`;
+      }).join(``);
+      layer.innerHTML = pins;
+    }
+
+    function renderShopsGrid() {
+      const grid = document.getElementById(`shops-grid`);
+      const countText = document.getElementById(`results-count-text`);
+      if (!grid || !countText) return;
+      const filtered = getFilteredShops();
+      countText.textContent = `顯示 ${filtered.length} / ${SHOPS.length} 家海防精選名店與市場`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="empty-state">
+          <i data-lucide="search-x" aria-hidden="true" style="width:28px;height:28px;color:var(--primary);"></i>
+          <strong>找不到符合目前條件的店家</strong>
+          <p style="margin:0;color:var(--on-surface-variant);">請嘗試清空關鍵字，或切回「全部店家與市場」查看完整 25 家清單。</p>
+          <button type="button" class="btn-primary" onclick="resetAllFilters()">重設所有篩選條件</button>
+        </div>`;
+        if (window.lucide) window.lucide.createIcons();
+        return;
+      }
+
+      grid.innerHTML = filtered.map(function (s) {
+        const catMeta = getCategoryMeta(s.category);
+        const isSelected = state.selectedId === s.id;
+        const isSaved = state.savedIds.indexOf(s.id) !== -1;
+        return `<div class="shop-card-wrapper">
+          <article class="shop-card${isSelected ? ` is-selected` : ``}">
+            <div class="shop-scene-thumb">
+              <img class="shop-photo" src="${SHOP_PHOTOS[s.id].src}" alt="${SHOP_PHOTOS[s.id].alt}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('afterbegin', '<div style=&quot;padding:3rem 1rem;text-align:center;color:#7b6758&quot;>圖片暫時無法載入</div>')">
+              <span class="shop-photo-tag">${SHOP_PHOTOS[s.id].label}</span>
+              <span class="shop-index-tag">#${s.id < 10 ? `0${s.id}` : s.id}</span>
+              <span class="shop-hours-tag">${s.hours.split(`（`)[0]}</span>
+            </div>
+            <div class="shop-body">
+              <div class="shop-meta-row">
+                <span class="badge-emerald">${catMeta.label.split(` `)[0]}</span>
+                <span class="badge-sand">${s.district}</span>
+              </div>
+              <h3 class="shop-title">
+                ${s.name}
+                <span class="shop-vn-name">${s.vnName}</span>
+              </h3>
+              <p class="shop-scene-desc">${s.scene}</p>
+              <div class="shop-detail-list">
+                <div class="detail-line"><strong>必點招牌：</strong><span>${s.signature}</span></div>
+                <div class="detail-line"><strong>街道地址：</strong><span>${s.address}</span></div>
+                <div class="detail-line"><strong>參考價位：</strong><span>${s.price}</span></div>
+              </div>
+              <div class="shop-actions">
+                <button type="button" class="btn-primary" onclick="selectShop(${s.id})">
+                  <i data-lucide="eye" aria-hidden="true" style="width:15px;height:15px;"></i>
+                  <span>${isSelected ? `檢視中` : `實景特寫`}</span>
+                </button>
+                <button type="button" class="btn-secondary${isSaved ? ` is-active` : ``}" onclick="toggleSaveShop(${s.id})">
+                  <i data-lucide="bookmark" aria-hidden="true" style="width:15px;height:15px;"></i>
+                  <span>${isSaved ? `已收藏` : `收藏`}</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>`;
+      }).join(``);
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function renderInspector() {
+      const box = document.getElementById(`scene-inspector`);
+      if (!box) return;
+      const shop = SHOPS.find(function (s) { return s.id === state.selectedId; }) || SHOPS[0];
+      const catMeta = getCategoryMeta(shop.category);
+      const isSaved = state.savedIds.indexOf(shop.id) !== -1;
+      const timeDesc = shop.times.map(function (t) { return TIME_LABELS[t]; }).join(` · `);
+
+      box.innerHTML = `<div class="inspector-visual">
+          <img class="shop-photo" src="${SHOP_PHOTOS[shop.id].src}" alt="${SHOP_PHOTOS[shop.id].alt}" loading="lazy" referrerpolicy="no-referrer">
+        </div>
+        <div class="inspector-content">
+          <div class="shop-meta-row">
+            <span class="badge-terracotta">#${shop.id < 10 ? `0${shop.id}` : shop.id} · ${catMeta.label}</span>
+            <span class="badge-emerald">${shop.district}</span>
+          </div>
+          <h2 class="inspector-title">${shop.name}</h2>
+          <div style="font-family:var(--font-display-latin);font-weight:600;color:var(--primary);font-size:1.05rem;">${shop.vnName}</div>
+          <p class="shop-scene-desc">${shop.scene}</p>
+          <div class="callout-box">
+            <strong>點餐越南語實戰：</strong><br>
+            <span>${shop.orderPhrase}</span>
+          </div>
+          <div class="shop-detail-list">
+            <div class="detail-line"><strong>完整地址：</strong><span>${shop.address}</span></div>
+            <div class="detail-line"><strong>車站距離：</strong><span>${shop.stationTip}</span></div>
+            <div class="detail-line"><strong>營業時間：</strong><span>${shop.hours}</span></div>
+            <div class="detail-line"><strong>推薦時段：</strong><span>${timeDesc}</span></div>
+            <div class="detail-line"><strong>必點推薦：</strong><span>${shop.signature}</span></div>
+            <div class="detail-line"><strong>參考價位：</strong><span>${shop.price}</span></div>
+          </div>
+          <button type="button" class="btn-primary" onclick="toggleSaveShop(${shop.id})">
+            <i data-lucide="bookmark" aria-hidden="true" style="width:15px;height:15px;"></i>
+            <span>${isSaved ? `移出我的口袋清單` : `加入我的口袋美食清單`}</span>
+          </button>
+        </div>`;
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function renderPocketPanel() {
+      const container = document.getElementById(`pocket-content`);
+      const badge = document.getElementById(`pocket-badge`);
+      const kpiSaved = document.getElementById(`kpi-saved-count`);
+      const kpiCap = document.getElementById(`kpi-visited-caption`);
+      if (!container || !badge || !kpiSaved || !kpiCap) return;
+
+      const savedShops = SHOPS.filter(function (s) { return state.savedIds.indexOf(s.id) !== -1; });
+      const visitedCount = savedShops.filter(function (s) { return state.visitedIds.indexOf(s.id) !== -1; }).length;
+
+      badge.textContent = `${savedShops.length} 家`;
+      kpiSaved.textContent = `${savedShops.length}`;
+      kpiCap.textContent = savedShops.length === 0
+        ? `點擊卡片收藏店家`
+        : `已完成 ${visitedCount} / ${savedShops.length} 站`;
+
+      if (savedShops.length === 0) {
+        container.innerHTML = `<p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">目前口袋清單為空。在左側任一張店家卡片點擊「收藏」，即可規劃專屬的海防吃貨散步路線。</p>`;
+        return;
+      }
+
+      container.innerHTML = `<ul class="pocket-list">${savedShops.map(function (s) {
+        const isVisited = state.visitedIds.indexOf(s.id) !== -1;
+        return `<li class="pocket-item${isVisited ? ` is-visited` : ``}">
+          <span class="pocket-name" style="cursor:pointer;" onclick="selectShop(${s.id})">#${s.id} ${s.name}</span>
+          <div class="pocket-item-btns">
+            <button type="button" class="icon-btn" title="${isVisited ? `取消完食標記` : `標記為已完食`}" onclick="toggleVisitedShop(${s.id})" aria-label="標記完食">
+              <i data-lucide="${isVisited ? `check-circle-2` : `circle`}" aria-hidden="true" style="width:15px;height:15px;color:var(--tertiary);"></i>
+            </button>
+            <button type="button" class="icon-btn" title="移除" onclick="toggleSaveShop(${s.id})" aria-label="移除收藏">
+              <i data-lucide="x" aria-hidden="true" style="width:15px;height:15px;"></i>
+            </button>
+          </div>
+        </li>`;
+      }).join(``)}</ul>`;
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function renderItinerary() {
+      const container = document.getElementById(`itinerary-container`);
+      const btn1 = document.getElementById(`itin-btn-1day`);
+      const btn5 = document.getElementById(`itin-btn-5day`);
+      if (!container || !btn1 || !btn5) return;
+      btn1.classList.toggle(`is-active`, state.itineraryMode === `1day`);
+      btn5.classList.toggle(`is-active`, state.itineraryMode === `5day`);
+
+      const steps = ITINERARIES[state.itineraryMode] || ITINERARIES[`1day`];
+      container.innerHTML = steps.map(function (step) {
+        return `<article class="itinerary-step">
+          <span class="step-kicker">${step.kicker}</span>
+          <h3 class="step-title">${step.title}</h3>
+          <p style="margin:0;font-size:0.875rem;color:var(--on-surface-variant);">${step.desc}</p>
+        </article>`;
+      }).join(``);
+    }
+
+    function syncTimeButtonsUI() {
+      const btns = document.querySelectorAll(`.time-slot-btn`);
+      btns.forEach(function (btn) {
+        btn.classList.toggle(`is-active`, btn.dataset.time === state.time);
+      });
+      const badge = document.getElementById(`active-time-badge`);
+      if (badge) {
+        badge.textContent = state.time === `all` ? `全時段` : TIME_LABELS[state.time];
+      }
+      const timeSel = document.getElementById(`time-select`);
+      if (timeSel) timeSel.value = state.time;
+    }
+
+    function refreshAll() {
+      renderCategoryPills();
+      syncTimeButtonsUI();
+      renderMapPins();
+      renderShopsGrid();
+      renderInspector();
+      renderPocketPanel();
+      renderItinerary();
+    }
+
+    function persistState() {
+      const snapshot = {
+        savedIds: state.savedIds,
+        visitedIds: state.visitedIds,
+        selectedId: state.selectedId,
+        itineraryMode: state.itineraryMode
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(snapshot));
+      } catch (err) {
+        // Browsers with storage disabled can still use the page normally.
+      }
+      // Keep compatibility with the original preview environment when present.
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        window.notebookAppApi.setAppState(snapshot).catch(function () {});
+      }
+    }
+
+    // Hoisted Event Handlers
+    function setCategory(catId) {
+      state.category = catId;
+      refreshAll();
+    }
+
+    function handleSearchInput(val) {
+      state.search = val;
+      renderMapPins();
+      renderShopsGrid();
+    }
+
+    function handleDistrictChange(val) {
+      state.district = val;
+      renderMapPins();
+      renderShopsGrid();
+    }
+
+    function selectDistrictFromMap(district) {
+      state.district = district;
+      const sel = document.getElementById(`district-select`);
+      if (sel) sel.value = district;
+      renderMapPins();
+      renderShopsGrid();
+    }
+
+    function handleTimeChange(val) {
+      state.time = val;
+      syncTimeButtonsUI();
+      renderMapPins();
+      renderShopsGrid();
+    }
+
+    function toggleTimeSlot(slot) {
+      state.time = state.time === slot ? `all` : slot;
+      syncTimeButtonsUI();
+      renderMapPins();
+      renderShopsGrid();
+    }
+
+    function toggleSavedOnly() {
+      state.savedOnly = !state.savedOnly;
+      const btn = document.getElementById(`saved-only-btn`);
+      if (btn) btn.classList.toggle(`is-active`, state.savedOnly);
+      renderMapPins();
+      renderShopsGrid();
+    }
+
+    function resetAllFilters() {
+      state.search = ``;
+      state.category = `all`;
+      state.district = `all`;
+      state.time = `all`;
+      state.savedOnly = false;
+      const sInput = document.getElementById(`search-input`);
+      const dSel = document.getElementById(`district-select`);
+      const tSel = document.getElementById(`time-select`);
+      const sBtn = document.getElementById(`saved-only-btn`);
+      if (sInput) sInput.value = ``;
+      if (dSel) dSel.value = `all`;
+      if (tSel) tSel.value = `all`;
+      if (sBtn) sBtn.classList.remove(`is-active`);
+      refreshAll();
+    }
+
+    function selectShop(shopId) {
+      state.selectedId = shopId;
+      renderMapPins();
+      renderShopsGrid();
+      renderInspector();
+      persistState();
+      if (window.innerWidth <= 1024) {
+        const insp = document.getElementById(`scene-inspector`);
+        if (insp) insp.scrollIntoView({ behavior: `smooth`, block: `nearest` });
+      }
+    }
+
+    function toggleSaveShop(shopId) {
+      const idx = state.savedIds.indexOf(shopId);
+      if (idx === -1) {
+        state.savedIds.push(shopId);
+      } else {
+        state.savedIds.splice(idx, 1);
+      }
+      renderShopsGrid();
+      renderInspector();
+      renderPocketPanel();
+      persistState();
+    }
+
+    function toggleVisitedShop(shopId) {
+      const idx = state.visitedIds.indexOf(shopId);
+      if (idx === -1) {
+        state.visitedIds.push(shopId);
+      } else {
+        state.visitedIds.splice(idx, 1);
+      }
+      renderPocketPanel();
+      persistState();
+    }
+
+    function resetPocketTour(btn) {
+      const toast = document.getElementById(`pocket-toast`);
+      if (state.savedIds.length === 0) {
+        if (toast) toast.textContent = `清單已經是空的。`;
+        return;
+      }
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `再點一次確認清空`;
+        if (toast) toast.textContent = `請再點擊一次「再點一次確認清空」以清除全部收藏。`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `清空清單`;
+      state.savedIds = [];
+      state.visitedIds = [];
+      if (toast) toast.textContent = `已清空海防美食口袋清單。`;
+      renderShopsGrid();
+      renderInspector();
+      renderPocketPanel();
+      persistState();
+    }
+
+    function exportPocketTour() {
+      const toast = document.getElementById(`pocket-toast`);
+      const savedShops = SHOPS.filter(function (s) { return state.savedIds.indexOf(s.id) !== -1; });
+      if (savedShops.length === 0) {
+        if (toast) toast.textContent = `請先收藏至少一家店家，再匯出清單。`;
+        return;
+      }
+      const lines = [
+        `鳳凰花城 Hải Phòng — 我的海防美食口袋清單`,
+        `==================================================`,
+        ``
+      ];
+      savedShops.forEach(function (s, idx) {
+        const done = state.visitedIds.indexOf(s.id) !== -1 ? `[已完食]` : `[待品嚐]`;
+        lines.push(`${idx + 1}. ${done} ${s.name} (${s.vnName})`);
+        lines.push(`   地址：${s.address}`);
+        lines.push(`   時間：${s.hours} | 參考價位：${s.price}`);
+        lines.push(`   必點：${s.signature}`);
+        lines.push(``);
+      });
+      const content = lines.join(`\n`);
+
+      const blob = new Blob([`\ufeff`, content], { type: `text/plain;charset=utf-8` });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement(`a`);
+      link.href = url;
+      link.download = `haiphong_food_tour.txt`;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+      if (toast) toast.textContent = `已匯出 haiphong_food_tour.txt！`;
+    }
+
+    function switchItinerary(mode) {
+      state.itineraryMode = mode;
+      renderItinerary();
+      persistState();
+    }
+
+    async function initApp() {
+      renderCategoryBars();
+
+      // Restore saved favourites and progress on GitHub Pages / static hosting.
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const saved = raw ? JSON.parse(raw) : null;
+        if (saved) {
+          if (Array.isArray(saved.savedIds)) state.savedIds = saved.savedIds;
+          if (Array.isArray(saved.visitedIds)) state.visitedIds = saved.visitedIds;
+          if (typeof saved.selectedId === `number`) state.selectedId = saved.selectedId;
+          if (saved.itineraryMode === `1day` || saved.itineraryMode === `5day`) {
+            state.itineraryMode = saved.itineraryMode;
+          }
+        }
+      } catch (err) {
+        // Continue with the default state if local storage is unavailable.
+      }
+
+      // Also restore preview-host state when the original host API exists.
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved) {
+            if (Array.isArray(saved.savedIds)) state.savedIds = saved.savedIds;
+            if (Array.isArray(saved.visitedIds)) state.visitedIds = saved.visitedIds;
+            if (typeof saved.selectedId === `number`) state.selectedId = saved.selectedId;
+            if (saved.itineraryMode === `1day` || saved.itineraryMode === `5day`) state.itineraryMode = saved.itineraryMode;
+          }
+        } catch (err) { /* Use local state. */ }
+      }
+
+      refreshAll();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
